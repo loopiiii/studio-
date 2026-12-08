@@ -51,6 +51,15 @@ export type StoryboardPopup = {
   icon?: PopupIconName;
   /** Optional image path inside public/ (e.g. "drive_assets/overlays/chart.png") */
   image?: string;
+  /** Optional muted B-roll video clip inside public/ (e.g. "drive_assets/ep1video/clip.mp4") */
+  video?: string;
+  /** Start offset in seconds within the B-roll video clip */
+  videoStartSec?: number;
+  videoPlaybackRate?: number;
+  /** Subtle zoom factor inside the comic video frame (default: 1.14) */
+  videoZoom?: number;
+  /** Corner sticker/badge label at bottom-right of the video card */
+  videoTag?: string;
   style?: PopupStyle;
   /** Delay in seconds from scene start */
   startSec?: number;
@@ -88,11 +97,20 @@ export type StoryboardBackground = {
   /** Optional background image inside public/ (e.g. "drive_assets/backgrounds/office.jpg") */
   image?: string;
   imageOpacity?: number;
+  /** Optional full-bleed muted B-roll video inside public/ (e.g. "drive_assets/ep1video/clip.mp4") */
+  video?: string;
+  videoOpacity?: number;
+  videoStartSec?: number;
+  videoPlaybackRate?: number;
 };
 
 export type StoryboardScene = {
   id: string;
   durationInSeconds: number;
+  /** "default" shows Stickman + optional card; "broll-full" shows full-bleed muted B-roll cutaway */
+  layout?: "default" | "broll-full";
+  /** When layout === "broll-full", optionally show a corner Stickman reaction (default: true) */
+  showCharacterInBroll?: boolean;
   background?: StoryboardBackground;
   character: StoryboardCharacter;
   camera?: StoryboardCamera;

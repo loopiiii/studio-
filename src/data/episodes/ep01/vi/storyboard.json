@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "projectName": "ep01_gian_hay_nhen",
+    "fps": 30,
+    "brandTag": "@STICKMAN.STUDIO",
+    "defaultBackground": "#fffdf5"
+  },
+  "audio": {
+    "voiceover": "drive_voice/ElevenLabs_2026-12-08T16_21_27_Nguyen TheManh_pvc_s50_sim75_v4.mp3",
+    "voiceoverVolume": 1,
+    "bgm": {
+      "src": "drive_assets/music/New Jeans Jersey Remix SLOWED - (Jiandro x Dxrkaii) - Jiandro.mp3",
+      "volume": 0.11
+    }
+  },
+  "captions": {
+    "enabled": true,
+    "highlightColor": "#facc15",
+    "textColor": "#ffffff",
+    "combineMs": 950
+  },
+  "scenes": [
+    {
+      "id": "s01_hook_choice",
+      "durationInSeconds": 3.6,
+      "layout": "default",
+      "background": {
+        "color": "#fef9c3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "left",
+        "scale": 1.06,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "popup": {
+        "badge": "CHỌN ĐI!",
+        "title": "NGỦ VỚI GIÁN HAY NHỆN?",
+        "video": "drive_assets/ep1video/Spider_and_cockroach_in_bedroom_13f431ce_1080p.mp4",
+        "videoZoom": 1.13,
+        "videoTag": "CHỌN ĐI!",
+        "icon": "alert",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.12,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s02_intro_analyze",
+      "durationInSeconds": 4.7,
+      "layout": "default",
+      "background": {
+        "color": "#fffdf5",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "left",
+        "scale": 1.04,
+        "enterAnimation": "slide-right",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "popup": {
+        "badge": "PHÂN TÍCH THỰC TẾ",
+        "title": "AI LÀ BỐ CỦA KINH HOÀNG?",
+        "video": "drive_assets/ep1video/Cockroach_and_spider_boxing_match_43354c93_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "SO KÈO!",
+        "icon": "brain",
+        "style": "comic-card",
+        "startSec": 0.12,
+        "accentColor": "#38bdf8"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "atSec": 0.0,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "s03_spider_slipper",
+      "durationInSeconds": 6.0,
+      "layout": "default",
+      "background": {
+        "color": "#fef9c3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "right",
+        "scale": 1.08,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.14,
+        "shake": {
+          "enabled": true,
+          "intensity": 24,
+          "startSec": 2.6,
+          "durationSec": 0.45
+        }
+      },
+      "popup": {
+        "badge": "ROUND 1 · ĐỘ LÌ ĐÒN",
+        "title": "1 PHÁT DÉP TỔ ONG!",
+        "subtitle": "Nhện bay màu không nói nhiều",
+        "video": "drive_assets/ep1video/Rubber_slipper_crushes_resilient…_a0d71003_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "DÉP TỔ ONG",
+        "icon": "zap",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/soraatwod-punch-416719.mp3",
+          "atSec": 2.6,
+          "volume": 0.45,
+          "visualText": "BỐP!!"
+        }
+      ]
+    },
+    {
+      "id": "s04_roach_setup",
+      "durationInSeconds": 2.9,
+      "layout": "default",
+      "background": {
+        "color": "#ffedd5",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "center",
+        "scale": 1.12,
+        "enterAnimation": "slide-up",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.14
+      },
+      "popup": {
+        "badge": "CÒN CON GIÁN?",
+        "title": "Mày biết nó ảo cỡ nào không?",
+        "icon": "sparkles",
+        "style": "speech-bubble",
+        "startSec": 0.1,
+        "accentColor": "#fb923c"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.1,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s05_roach_underwater",
+      "durationInSeconds": 4.9,
+      "layout": "default",
+      "background": {
+        "color": "#e0f2fe",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "left",
+        "scale": 1.05,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.1
+      },
+      "popup": {
+        "badge": "CHỈ SỐ ẢO MA",
+        "title": "40P NÍN THỞ · 10x PHÓNG XẠ",
+        "subtitle": "Boss bất tử ngoài đời thực!",
+        "video": "drive_assets/ep1video/Cockroach_sitting_underwater_wea…_9c5876d5_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "40P · 10X",
+        "icon": "trophy",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#38bdf8"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "atSec": 0.0,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "s06_headless_circles",
+      "durationInSeconds": 4.3,
+      "layout": "default",
+      "background": {
+        "color": "#fee2e2",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "right",
+        "scale": 1.1,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.14,
+        "shake": {
+          "enabled": true,
+          "intensity": 22,
+          "startSec": 0.35,
+          "durationSec": 0.5
+        }
+      },
+      "popup": {
+        "badge": "CHẶT BAY ĐẦU!",
+        "title": "VẪN CHẠY THÊM CẢ TUẦN!",
+        "video": "drive_assets/ep1video/Cockroach_running_in_circles_7b7152b7_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "KHÔNG ĐẦU?!",
+        "icon": "skull",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#fb7185"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/freesound_community-brake-6315.mp3",
+          "atSec": 0.08,
+          "volume": 0.4
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s07_starve_punchline",
+      "durationInSeconds": 3.6,
+      "layout": "default",
+      "background": {
+        "color": "#fecaca",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "left",
+        "scale": 1.14,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.18,
+        "shake": {
+          "enabled": true,
+          "intensity": 26,
+          "startSec": 0.3,
+          "durationSec": 0.55
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "HẾT CỨU!",
+        "title": "CHẾT VÌ ĐÓI CHỨ KHÔNG PHẢI MẤT ĐẦU!",
+        "video": "drive_assets/ep1video/Cartoon_cockroach_lying_on_back_64c4167b_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "HẾT CỨU!",
+        "icon": "skull",
+        "style": "stamp",
+        "startSec": 0.08,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "atSec": 0.3,
+          "volume": 0.45,
+          "visualText": "HẾT CỨU!!"
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s08_spider_venom",
+      "durationInSeconds": 6.8,
+      "layout": "default",
+      "background": {
+        "color": "#fffdf5",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "idle",
+        "position": "left",
+        "scale": 1.05,
+        "enterAnimation": "slide-right",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "popup": {
+        "badge": "ROUND 2 · NẾT ĂN Ở",
+        "title": "Nhện nhìn hơi rén thật...",
+        "subtitle": "Chân dài, mắt nhiều, có con có độc",
+        "video": "drive_assets/ep1video/Spider_dripping_venom_ea2ed7a7_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "HƠI RÉN!",
+        "icon": "alert",
+        "style": "comic-card",
+        "startSec": 0.12,
+        "accentColor": "#a78bfa"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.15,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s09_spider_good_roommate",
+      "durationInSeconds": 9.2,
+      "layout": "default",
+      "background": {
+        "color": "#dcfce7",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "right",
+        "scale": 1.06,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "popup": {
+        "badge": "BẠN CÙNG PHÒNG 10 ĐIỂM",
+        "title": "HƯỚNG NỘI · BẮT MUỖI FREE",
+        "subtitle": "Ngồi im góc trần nhà, cực kỳ tử tế!",
+        "video": "drive_assets/ep1video/Spider_wearing_headphones_catchi…_e34cbe7e_1080p (1).mp4",
+        "videoZoom": 1.14,
+        "videoTag": "10 ĐIỂM",
+        "icon": "sparkles",
+        "style": "comic-card",
+        "startSec": 0.12,
+        "accentColor": "#4ade80"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.15,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s10_roach_trash",
+      "durationInSeconds": 6.8,
+      "layout": "default",
+      "background": {
+        "color": "#fef08a",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "angry",
+        "position": "center",
+        "scale": 1.2,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.2,
+        "shake": {
+          "enabled": true,
+          "intensity": 26,
+          "startSec": 2.5,
+          "durationSec": 0.55
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "CÒN CON GIÁN?",
+        "title": "BÃI RÁC DI ĐỘNG!",
+        "subtitle": "Vừa ở dơ vừa mất dạy 100%",
+        "icon": "skull",
+        "style": "stamp",
+        "startSec": 0.12,
+        "accentColor": "#fb7185"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "atSec": 2.5,
+          "volume": 0.45,
+          "visualText": "BÃI RÁC!!"
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s11_roach_toothbrush",
+      "durationInSeconds": 4.8,
+      "layout": "default",
+      "background": {
+        "color": "#fee2e2",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "right",
+        "scale": 1.08,
+        "enterAnimation": "slide-left",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.1
+      },
+      "popup": {
+        "badge": "SANG CHẤN TÂM LÝ",
+        "title": "DẠO MÁT BÀN CHẢI ĐÁNH RĂNG!",
+        "video": "drive_assets/ep1video/Cockroach_on_toothbrush_f10249c4_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "BÀN CHẢI RIP",
+        "icon": "alert",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#f87171"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.15,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s12_roach_nibbles",
+      "durationInSeconds": 3.9,
+      "layout": "default",
+      "background": {
+        "color": "#fce7f3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "left",
+        "scale": 1.1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.12
+      },
+      "popup": {
+        "badge": "PHÊ CHƯA?!",
+        "title": "GẶM LUÔN DA CHẾT TRÊN MÔI!",
+        "video": "drive_assets/ep1video/Cockroach_nibbles_sleeping_stickman_19611e45_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "PHÊ CHƯA?",
+        "icon": "skull",
+        "style": "comic-card",
+        "startSec": 0.08,
+        "accentColor": "#fb7185"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.1,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "s13_wings_warning",
+      "durationInSeconds": 4.3,
+      "layout": "default",
+      "background": {
+        "color": "#fecaca",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "center",
+        "scale": 1.24,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.25,
+        "shake": {
+          "enabled": true,
+          "intensity": 28,
+          "startSec": 2.6,
+          "durationSec": 0.65
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "PLOT TWIST KINH HOÀNG",
+        "title": "NÓ BẬT CÁNH!!",
+        "subtitle": "Mấy cái trên chưa thấm vào đâu...",
+        "icon": "flame",
+        "style": "stamp",
+        "startSec": 0.12,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/freesound_community-brake-6315.mp3",
+          "atSec": 0.1,
+          "volume": 0.4
+        },
+        {
+          "name": "boom",
+          "atSec": 2.6,
+          "volume": 0.45,
+          "visualText": "BẬT CÁNH!!"
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s14_slipper_hero",
+      "durationInSeconds": 5.4,
+      "layout": "default",
+      "background": {
+        "color": "#fef9c3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "left",
+        "scale": 1.08,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.1
+      },
+      "popup": {
+        "badge": "LÚC NÓ CÒN BÒ",
+        "title": "CHIẾN THẦN DÉP TỔ ONG",
+        "subtitle": "Cảm giác bất khả chiến bại...",
+        "video": "drive_assets/ep1video/Rubber_slipper_crushes_resilient…_a0d71003_1080p.mp4",
+        "videoStartSec": 0.8,
+        "videoZoom": 1.14,
+        "videoTag": "CHIẾN THẦN",
+        "icon": "trophy",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "atSec": 0.0,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "s15_jet_mode",
+      "durationInSeconds": 5.4,
+      "layout": "default",
+      "background": {
+        "color": "#ffedd5",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "right",
+        "scale": 1.12,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.16,
+        "shake": {
+          "enabled": true,
+          "intensity": 24,
+          "startSec": 2.7,
+          "durationSec": 0.65
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "BÁO ĐỘNG ĐỎ",
+        "title": "CHẾ ĐỘ MÁY BAY PHẢN LỰC!",
+        "video": "drive_assets/ep1video/Cockroach_scares_stickman_with_s…_b59ee9af_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "PHẢN LỰC!!",
+        "icon": "zap",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/universfield-cartoon-rocket-whoosh-229207.mp3",
+          "atSec": 2.7,
+          "volume": 0.45,
+          "visualText": "VÙÙÙ!!"
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s16_fire_siren",
+      "durationInSeconds": 6.6,
+      "layout": "default",
+      "background": {
+        "color": "#fee2e2",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "angry",
+        "position": "center",
+        "scale": 1.24,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.24,
+        "shake": {
+          "enabled": true,
+          "intensity": 28,
+          "startSec": 4.0,
+          "durationSec": 0.8
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "1M8 · 6 MÚI CŨNG CHẠY",
+        "title": "HÉT NHƯ CÒI CỨU HỎA!",
+        "subtitle": "Vứt dép bỏ chạy trong 0.5 giây!",
+        "icon": "flame",
+        "style": "stamp",
+        "startSec": 0.12,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/wings_of_freedom-fire-truck-430455.mp3",
+          "atSec": 4.0,
+          "volume": 0.45,
+          "visualText": "Ó E Ó E!!"
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "s17_verdict",
+      "durationInSeconds": 7.2,
+      "layout": "default",
+      "background": {
+        "color": "#fffdf5",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "left",
+        "scale": 1.05,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-out",
+        "zoomIntensity": 0.1
+      },
+      "popup": {
+        "badge": "CHỐT LẠI",
+        "title": "NHỆN CÓ TÂM vs GIÁN BẤT TỬ",
+        "subtitle": "Vừa ở dơ · Vừa biết bay!",
+        "video": "drive_assets/ep1video/Cockroach_and_spider_boxing_match_43354c93_1080p.mp4",
+        "videoZoom": 1.14,
+        "videoTag": "CHỐT KÈO!",
+        "icon": "brain",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#38bdf8"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/rajatchoudhary-single-clap-sound-effect-355862.mp3",
+          "atSec": 0.15,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "s18_cta_comment",
+      "durationInSeconds": 9.2,
+      "layout": "default",
+      "background": {
+        "color": "#fef9c3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "right",
+        "scale": 1.08,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "popup": {
+        "badge": "COMMENT BÊN DƯỚI!",
+        "title": "BẠN CHỌN GIÁN HAY NHỆN?",
+        "subtitle": "Cá 90% chọn giống nhau!",
+        "video": "drive_assets/ep1video/Spider_and_cockroach_in_bedroom_13f431ce_1080p.mp4",
+        "videoZoom": 1.13,
+        "videoTag": "COMMENT ĐI!",
+        "icon": "sparkles",
+        "style": "comic-card",
+        "startSec": 0.12,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/rajatchoudhary-single-clap-sound-effect-355862.mp3",
+          "atSec": 5.6,
+          "volume": 0.35
+        }
+      ]
+    }
+  ]
+}

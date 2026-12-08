@@ -34,8 +34,10 @@ function collectReferencedPaths(storyboard) {
 
   for (const scene of storyboard?.scenes ?? []) {
     maybeAdd(scene?.background?.image);
+    maybeAdd(scene?.background?.video);
     maybeAdd(scene?.character?.customAsset);
     maybeAdd(scene?.popup?.image);
+    maybeAdd(scene?.popup?.video);
     for (const sfx of scene?.sfx ?? []) {
       maybeAdd(sfx?.src);
     }

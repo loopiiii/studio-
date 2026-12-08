@@ -1,0 +1,2599 @@
+[
+  {
+    "text": "Ngủ",
+    "startMs": 0,
+    "endMs": 220,
+    "timestampMs": 110,
+    "confidence": 0.8363
+  },
+  {
+    "text": " chung",
+    "startMs": 220,
+    "endMs": 420,
+    "timestampMs": 320,
+    "confidence": 0.6599
+  },
+  {
+    "text": " phòng",
+    "startMs": 420,
+    "endMs": 680,
+    "timestampMs": 550,
+    "confidence": 0.9619
+  },
+  {
+    "text": " với",
+    "startMs": 680,
+    "endMs": 820,
+    "timestampMs": 750,
+    "confidence": 0.9688
+  },
+  {
+    "text": " một",
+    "startMs": 820,
+    "endMs": 960,
+    "timestampMs": 890,
+    "confidence": 0.6131
+  },
+  {
+    "text": " con",
+    "startMs": 960,
+    "endMs": 1120,
+    "timestampMs": 1040,
+    "confidence": 0.7494
+  },
+  {
+    "text": " gián",
+    "startMs": 1120,
+    "endMs": 1440,
+    "timestampMs": 1280,
+    "confidence": 0.7733
+  },
+  {
+    "text": " hay",
+    "startMs": 1440,
+    "endMs": 1860,
+    "timestampMs": 1650,
+    "confidence": 0.5833
+  },
+  {
+    "text": " một",
+    "startMs": 1860,
+    "endMs": 2000,
+    "timestampMs": 1930,
+    "confidence": 0.9835
+  },
+  {
+    "text": " con",
+    "startMs": 2000,
+    "endMs": 2140,
+    "timestampMs": 2070,
+    "confidence": 0.9737
+  },
+  {
+    "text": " nhện.",
+    "startMs": 2140,
+    "endMs": 2500,
+    "timestampMs": 2320,
+    "confidence": 0.659
+  },
+  {
+    "text": " Mày",
+    "startMs": 2660,
+    "endMs": 2880,
+    "timestampMs": 2770,
+    "confidence": 0.9591
+  },
+  {
+    "text": " chọn",
+    "startMs": 2880,
+    "endMs": 3040,
+    "timestampMs": 2960,
+    "confidence": 0.9009
+  },
+  {
+    "text": " đi.",
+    "startMs": 3040,
+    "endMs": 3200,
+    "timestampMs": 3120,
+    "confidence": 0.768
+  },
+  {
+    "text": " Đừng",
+    "startMs": 3880,
+    "endMs": 3980,
+    "timestampMs": 3930,
+    "confidence": 0.952
+  },
+  {
+    "text": " vội",
+    "startMs": 3980,
+    "endMs": 4200,
+    "timestampMs": 4090,
+    "confidence": 0.9696
+  },
+  {
+    "text": " chọn",
+    "startMs": 4200,
+    "endMs": 4420,
+    "timestampMs": 4310,
+    "confidence": 0.9416
+  },
+  {
+    "text": " bừa,",
+    "startMs": 4420,
+    "endMs": 4680,
+    "timestampMs": 4550,
+    "confidence": 0.8008
+  },
+  {
+    "text": " để",
+    "startMs": 4860,
+    "endMs": 5180,
+    "timestampMs": 5020,
+    "confidence": 0.993
+  },
+  {
+    "text": " tao",
+    "startMs": 5180,
+    "endMs": 5360,
+    "timestampMs": 5270,
+    "confidence": 0.9806
+  },
+  {
+    "text": " phân",
+    "startMs": 5360,
+    "endMs": 5560,
+    "timestampMs": 5460,
+    "confidence": 0.9251
+  },
+  {
+    "text": " tích",
+    "startMs": 5560,
+    "endMs": 5720,
+    "timestampMs": 5640,
+    "confidence": 0.2047
+  },
+  {
+    "text": " cho",
+    "startMs": 5720,
+    "endMs": 5880,
+    "timestampMs": 5800,
+    "confidence": 0.9961
+  },
+  {
+    "text": " nghe",
+    "startMs": 5880,
+    "endMs": 6060,
+    "timestampMs": 5970,
+    "confidence": 0.9895
+  },
+  {
+    "text": " coi",
+    "startMs": 6060,
+    "endMs": 6340,
+    "timestampMs": 6200,
+    "confidence": 0.9534
+  },
+  {
+    "text": " thằng",
+    "startMs": 6340,
+    "endMs": 6560,
+    "timestampMs": 6450,
+    "confidence": 0.8363
+  },
+  {
+    "text": " nào",
+    "startMs": 6560,
+    "endMs": 6900,
+    "timestampMs": 6730,
+    "confidence": 0.9986
+  },
+  {
+    "text": " mới",
+    "startMs": 6900,
+    "endMs": 7060,
+    "timestampMs": 6980,
+    "confidence": 0.9969
+  },
+  {
+    "text": " là",
+    "startMs": 7060,
+    "endMs": 7160,
+    "timestampMs": 7110,
+    "confidence": 0.9968
+  },
+  {
+    "text": " bố",
+    "startMs": 7160,
+    "endMs": 7400,
+    "timestampMs": 7280,
+    "confidence": 0.9618
+  },
+  {
+    "text": " của",
+    "startMs": 7400,
+    "endMs": 7560,
+    "timestampMs": 7480,
+    "confidence": 0.9868
+  },
+  {
+    "text": " kinh",
+    "startMs": 7560,
+    "endMs": 7720,
+    "timestampMs": 7640,
+    "confidence": 0.8726
+  },
+  {
+    "text": " hoàng.",
+    "startMs": 7720,
+    "endMs": 7980,
+    "timestampMs": 7850,
+    "confidence": 0.9542
+  },
+  {
+    "text": " Nói",
+    "startMs": 8580,
+    "endMs": 8940,
+    "timestampMs": 8760,
+    "confidence": 0.9894
+  },
+  {
+    "text": " về",
+    "startMs": 8940,
+    "endMs": 9040,
+    "timestampMs": 8990,
+    "confidence": 0.985
+  },
+  {
+    "text": " độ",
+    "startMs": 9040,
+    "endMs": 9160,
+    "timestampMs": 9100,
+    "confidence": 0.9706
+  },
+  {
+    "text": " lì",
+    "startMs": 9160,
+    "endMs": 9360,
+    "timestampMs": 9260,
+    "confidence": 0.7417
+  },
+  {
+    "text": " đòn",
+    "startMs": 9360,
+    "endMs": 9580,
+    "timestampMs": 9470,
+    "confidence": 0.9402
+  },
+  {
+    "text": " trước",
+    "startMs": 9580,
+    "endMs": 9780,
+    "timestampMs": 9680,
+    "confidence": 0.9941
+  },
+  {
+    "text": " nha.",
+    "startMs": 9780,
+    "endMs": 9980,
+    "timestampMs": 9880,
+    "confidence": 0.9515
+  },
+  {
+    "text": " Con",
+    "startMs": 10460,
+    "endMs": 10640,
+    "timestampMs": 10550,
+    "confidence": 0.8712
+  },
+  {
+    "text": " nhện",
+    "startMs": 10640,
+    "endMs": 11000,
+    "timestampMs": 10820,
+    "confidence": 0.9102
+  },
+  {
+    "text": " á,",
+    "startMs": 11000,
+    "endMs": 11120,
+    "timestampMs": 11060,
+    "confidence": 0.604
+  },
+  {
+    "text": " một",
+    "startMs": 11420,
+    "endMs": 11520,
+    "timestampMs": 11470,
+    "confidence": 0.8544
+  },
+  {
+    "text": " phát",
+    "startMs": 11520,
+    "endMs": 11780,
+    "timestampMs": 11650,
+    "confidence": 0.9039
+  },
+  {
+    "text": " dép",
+    "startMs": 11780,
+    "endMs": 12060,
+    "timestampMs": 11920,
+    "confidence": 0.419
+  },
+  {
+    "text": " tổ",
+    "startMs": 12060,
+    "endMs": 12220,
+    "timestampMs": 12140,
+    "confidence": 0.9661
+  },
+  {
+    "text": " ong",
+    "startMs": 12220,
+    "endMs": 12460,
+    "timestampMs": 12340,
+    "confidence": 0.7457
+  },
+  {
+    "text": " là",
+    "startMs": 12460,
+    "endMs": 12520,
+    "timestampMs": 12490,
+    "confidence": 0.9587
+  },
+  {
+    "text": " chết",
+    "startMs": 12520,
+    "endMs": 12740,
+    "timestampMs": 12630,
+    "confidence": 0.9538
+  },
+  {
+    "text": " mẹ",
+    "startMs": 12740,
+    "endMs": 12980,
+    "timestampMs": 12860,
+    "confidence": 0.9829
+  },
+  {
+    "text": " luôn,",
+    "startMs": 12980,
+    "endMs": 13180,
+    "timestampMs": 13080,
+    "confidence": 0.9968
+  },
+  {
+    "text": " không",
+    "startMs": 13520,
+    "endMs": 13620,
+    "timestampMs": 13570,
+    "confidence": 0.9746
+  },
+  {
+    "text": " nói",
+    "startMs": 13620,
+    "endMs": 13760,
+    "timestampMs": 13690,
+    "confidence": 0.9859
+  },
+  {
+    "text": " nhiều.",
+    "startMs": 13760,
+    "endMs": 13940,
+    "timestampMs": 13850,
+    "confidence": 0.9916
+  },
+  {
+    "text": " Còn",
+    "startMs": 14480,
+    "endMs": 14680,
+    "timestampMs": 14580,
+    "confidence": 0.8985
+  },
+  {
+    "text": " con",
+    "startMs": 14680,
+    "endMs": 14840,
+    "timestampMs": 14760,
+    "confidence": 0.9118
+  },
+  {
+    "text": " gián,",
+    "startMs": 14840,
+    "endMs": 15060,
+    "timestampMs": 14950,
+    "confidence": 0.9934
+  },
+  {
+    "text": " mày",
+    "startMs": 15660,
+    "endMs": 15740,
+    "timestampMs": 15700,
+    "confidence": 0.9459
+  },
+  {
+    "text": " biết",
+    "startMs": 15740,
+    "endMs": 15860,
+    "timestampMs": 15800,
+    "confidence": 0.9971
+  },
+  {
+    "text": " nó",
+    "startMs": 15860,
+    "endMs": 15980,
+    "timestampMs": 15920,
+    "confidence": 0.9895
+  },
+  {
+    "text": " ảo",
+    "startMs": 15980,
+    "endMs": 16240,
+    "timestampMs": 16110,
+    "confidence": 0.888
+  },
+  {
+    "text": " cỡ",
+    "startMs": 16240,
+    "endMs": 16400,
+    "timestampMs": 16320,
+    "confidence": 0.6345
+  },
+  {
+    "text": " nào",
+    "startMs": 16400,
+    "endMs": 16560,
+    "timestampMs": 16480,
+    "confidence": 0.9804
+  },
+  {
+    "text": " không?",
+    "startMs": 16560,
+    "endMs": 16760,
+    "timestampMs": 16660,
+    "confidence": 0.99
+  },
+  {
+    "text": " Nín",
+    "startMs": 17400,
+    "endMs": 17620,
+    "timestampMs": 17510,
+    "confidence": 0.618
+  },
+  {
+    "text": " thở",
+    "startMs": 17620,
+    "endMs": 17820,
+    "timestampMs": 17720,
+    "confidence": 0.9542
+  },
+  {
+    "text": " 40",
+    "startMs": 17820,
+    "endMs": 18140,
+    "timestampMs": 17980,
+    "confidence": 0.9627
+  },
+  {
+    "text": " phút",
+    "startMs": 18140,
+    "endMs": 18420,
+    "timestampMs": 18280,
+    "confidence": 0.9899
+  },
+  {
+    "text": " dưới",
+    "startMs": 18420,
+    "endMs": 18580,
+    "timestampMs": 18500,
+    "confidence": 0.9873
+  },
+  {
+    "text": " nước,",
+    "startMs": 18580,
+    "endMs": 18780,
+    "timestampMs": 18680,
+    "confidence": 0.9984
+  },
+  {
+    "text": " chịu",
+    "startMs": 19280,
+    "endMs": 19460,
+    "timestampMs": 19370,
+    "confidence": 0.888
+  },
+  {
+    "text": " phóng",
+    "startMs": 19460,
+    "endMs": 19680,
+    "timestampMs": 19570,
+    "confidence": 0.9853
+  },
+  {
+    "text": " xạ",
+    "startMs": 19680,
+    "endMs": 19820,
+    "timestampMs": 19750,
+    "confidence": 0.7497
+  },
+  {
+    "text": " mạnh",
+    "startMs": 19820,
+    "endMs": 20020,
+    "timestampMs": 19920,
+    "confidence": 0.5609
+  },
+  {
+    "text": " gấp",
+    "startMs": 20020,
+    "endMs": 20200,
+    "timestampMs": 20110,
+    "confidence": 0.9623
+  },
+  {
+    "text": " 10",
+    "startMs": 20200,
+    "endMs": 20500,
+    "timestampMs": 20350,
+    "confidence": 0.9823
+  },
+  {
+    "text": " lần",
+    "startMs": 20500,
+    "endMs": 20680,
+    "timestampMs": 20590,
+    "confidence": 0.9826
+  },
+  {
+    "text": " con",
+    "startMs": 20680,
+    "endMs": 20860,
+    "timestampMs": 20770,
+    "confidence": 0.9302
+  },
+  {
+    "text": " người",
+    "startMs": 20860,
+    "endMs": 21080,
+    "timestampMs": 20970,
+    "confidence": 0.9983
+  },
+  {
+    "text": " vẫn",
+    "startMs": 21080,
+    "endMs": 21260,
+    "timestampMs": 21170,
+    "confidence": 0.9695
+  },
+  {
+    "text": " đéo",
+    "startMs": 21260,
+    "endMs": 21460,
+    "timestampMs": 21360,
+    "confidence": 0.917
+  },
+  {
+    "text": " chết.",
+    "startMs": 21460,
+    "endMs": 21760,
+    "timestampMs": 21610,
+    "confidence": 0.9764
+  },
+  {
+    "text": " Thậm",
+    "startMs": 22280,
+    "endMs": 22420,
+    "timestampMs": 22350,
+    "confidence": 0.9856
+  },
+  {
+    "text": " chí",
+    "startMs": 22420,
+    "endMs": 22680,
+    "timestampMs": 22550,
+    "confidence": 0.9853
+  },
+  {
+    "text": " chặt",
+    "startMs": 22680,
+    "endMs": 22980,
+    "timestampMs": 22830,
+    "confidence": 0.8346
+  },
+  {
+    "text": " bay",
+    "startMs": 22980,
+    "endMs": 23220,
+    "timestampMs": 23100,
+    "confidence": 0.8013
+  },
+  {
+    "text": " đầu",
+    "startMs": 23220,
+    "endMs": 23460,
+    "timestampMs": 23340,
+    "confidence": 0.9317
+  },
+  {
+    "text": " rồi,",
+    "startMs": 23460,
+    "endMs": 23760,
+    "timestampMs": 23610,
+    "confidence": 0.9919
+  },
+  {
+    "text": " nó",
+    "startMs": 24120,
+    "endMs": 24220,
+    "timestampMs": 24170,
+    "confidence": 0.9952
+  },
+  {
+    "text": " vẫn",
+    "startMs": 24220,
+    "endMs": 24360,
+    "timestampMs": 24290,
+    "confidence": 0.968
+  },
+  {
+    "text": " chạy",
+    "startMs": 24360,
+    "endMs": 24600,
+    "timestampMs": 24480,
+    "confidence": 0.9938
+  },
+  {
+    "text": " vòng",
+    "startMs": 24600,
+    "endMs": 24760,
+    "timestampMs": 24680,
+    "confidence": 0.9535
+  },
+  {
+    "text": " vòng",
+    "startMs": 24760,
+    "endMs": 24960,
+    "timestampMs": 24860,
+    "confidence": 0.991
+  },
+  {
+    "text": " thêm",
+    "startMs": 24960,
+    "endMs": 25140,
+    "timestampMs": 25050,
+    "confidence": 0.9319
+  },
+  {
+    "text": " cả",
+    "startMs": 25140,
+    "endMs": 25320,
+    "timestampMs": 25230,
+    "confidence": 0.9072
+  },
+  {
+    "text": " tuần",
+    "startMs": 25320,
+    "endMs": 25620,
+    "timestampMs": 25470,
+    "confidence": 0.9669
+  },
+  {
+    "text": " mới",
+    "startMs": 25620,
+    "endMs": 25760,
+    "timestampMs": 25690,
+    "confidence": 0.8191
+  },
+  {
+    "text": " chịu",
+    "startMs": 25760,
+    "endMs": 25960,
+    "timestampMs": 25860,
+    "confidence": 0.9931
+  },
+  {
+    "text": " chết.",
+    "startMs": 25960,
+    "endMs": 26180,
+    "timestampMs": 26070,
+    "confidence": 0.9979
+  },
+  {
+    "text": " Mà",
+    "startMs": 26560,
+    "endMs": 26720,
+    "timestampMs": 26640,
+    "confidence": 0.961
+  },
+  {
+    "text": " là",
+    "startMs": 26720,
+    "endMs": 26840,
+    "timestampMs": 26780,
+    "confidence": 0.9731
+  },
+  {
+    "text": " chết",
+    "startMs": 26840,
+    "endMs": 27020,
+    "timestampMs": 26930,
+    "confidence": 0.9956
+  },
+  {
+    "text": " vì",
+    "startMs": 27020,
+    "endMs": 27160,
+    "timestampMs": 27090,
+    "confidence": 0.9849
+  },
+  {
+    "text": " đói,",
+    "startMs": 27160,
+    "endMs": 27580,
+    "timestampMs": 27370,
+    "confidence": 0.913
+  },
+  {
+    "text": " chứ",
+    "startMs": 27660,
+    "endMs": 27740,
+    "timestampMs": 27700,
+    "confidence": 0.9557
+  },
+  {
+    "text": " không",
+    "startMs": 27740,
+    "endMs": 27880,
+    "timestampMs": 27810,
+    "confidence": 0.9971
+  },
+  {
+    "text": " phải",
+    "startMs": 27880,
+    "endMs": 28000,
+    "timestampMs": 27940,
+    "confidence": 0.999
+  },
+  {
+    "text": " chết",
+    "startMs": 28000,
+    "endMs": 28220,
+    "timestampMs": 28110,
+    "confidence": 0.9963
+  },
+  {
+    "text": " vì",
+    "startMs": 28220,
+    "endMs": 28320,
+    "timestampMs": 28270,
+    "confidence": 0.9851
+  },
+  {
+    "text": " mất",
+    "startMs": 28320,
+    "endMs": 28480,
+    "timestampMs": 28400,
+    "confidence": 0.9686
+  },
+  {
+    "text": " đầu.",
+    "startMs": 28480,
+    "endMs": 28700,
+    "timestampMs": 28590,
+    "confidence": 0.8986
+  },
+  {
+    "text": " Ô,",
+    "startMs": 28700,
+    "endMs": 28740,
+    "timestampMs": 28720,
+    "confidence": 0.0246
+  },
+  {
+    "text": " hết",
+    "startMs": 29080,
+    "endMs": 29300,
+    "timestampMs": 29190,
+    "confidence": 0.9155
+  },
+  {
+    "text": " cứu.",
+    "startMs": 29300,
+    "endMs": 29760,
+    "timestampMs": 29530,
+    "confidence": 0.9928
+  },
+  {
+    "text": " Xong",
+    "startMs": 30240,
+    "endMs": 30540,
+    "timestampMs": 30390,
+    "confidence": 0.6976
+  },
+  {
+    "text": " tới",
+    "startMs": 30540,
+    "endMs": 30720,
+    "timestampMs": 30630,
+    "confidence": 0.6554
+  },
+  {
+    "text": " cái",
+    "startMs": 30720,
+    "endMs": 30840,
+    "timestampMs": 30780,
+    "confidence": 0.7522
+  },
+  {
+    "text": " nết",
+    "startMs": 30840,
+    "endMs": 31000,
+    "timestampMs": 30920,
+    "confidence": 0.7998
+  },
+  {
+    "text": " ăn",
+    "startMs": 31000,
+    "endMs": 31200,
+    "timestampMs": 31100,
+    "confidence": 0.9927
+  },
+  {
+    "text": " ở",
+    "startMs": 31200,
+    "endMs": 31440,
+    "timestampMs": 31320,
+    "confidence": 0.9232
+  },
+  {
+    "text": " nè.",
+    "startMs": 31440,
+    "endMs": 31680,
+    "timestampMs": 31560,
+    "confidence": 0.8539
+  },
+  {
+    "text": " Nhện",
+    "startMs": 32300,
+    "endMs": 32700,
+    "timestampMs": 32500,
+    "confidence": 0.5871
+  },
+  {
+    "text": " nhìn",
+    "startMs": 32700,
+    "endMs": 33100,
+    "timestampMs": 32900,
+    "confidence": 0.8714
+  },
+  {
+    "text": " thì",
+    "startMs": 33100,
+    "endMs": 33220,
+    "timestampMs": 33160,
+    "confidence": 0.887
+  },
+  {
+    "text": " hơi",
+    "startMs": 33220,
+    "endMs": 33380,
+    "timestampMs": 33300,
+    "confidence": 0.9762
+  },
+  {
+    "text": " rén",
+    "startMs": 33380,
+    "endMs": 33600,
+    "timestampMs": 33490,
+    "confidence": 0.6125
+  },
+  {
+    "text": " thật,",
+    "startMs": 33600,
+    "endMs": 33800,
+    "timestampMs": 33700,
+    "confidence": 0.7051
+  },
+  {
+    "text": " chân",
+    "startMs": 34240,
+    "endMs": 34400,
+    "timestampMs": 34320,
+    "confidence": 0.9146
+  },
+  {
+    "text": " dài",
+    "startMs": 34400,
+    "endMs": 34720,
+    "timestampMs": 34560,
+    "confidence": 0.9299
+  },
+  {
+    "text": " mắt",
+    "startMs": 34720,
+    "endMs": 34980,
+    "timestampMs": 34850,
+    "confidence": 0.8271
+  },
+  {
+    "text": " nhiều,",
+    "startMs": 34980,
+    "endMs": 35280,
+    "timestampMs": 35130,
+    "confidence": 0.9935
+  },
+  {
+    "text": " có",
+    "startMs": 35640,
+    "endMs": 35780,
+    "timestampMs": 35710,
+    "confidence": 0.95
+  },
+  {
+    "text": " con",
+    "startMs": 35780,
+    "endMs": 36000,
+    "timestampMs": 35890,
+    "confidence": 0.9961
+  },
+  {
+    "text": " còn",
+    "startMs": 36000,
+    "endMs": 36180,
+    "timestampMs": 36090,
+    "confidence": 0.9884
+  },
+  {
+    "text": " có",
+    "startMs": 36180,
+    "endMs": 36320,
+    "timestampMs": 36250,
+    "confidence": 0.964
+  },
+  {
+    "text": " độc.",
+    "startMs": 36320,
+    "endMs": 36600,
+    "timestampMs": 36460,
+    "confidence": 0.7941
+  },
+  {
+    "text": " Nhưng",
+    "startMs": 36980,
+    "endMs": 37160,
+    "timestampMs": 37070,
+    "confidence": 0.973
+  },
+  {
+    "text": " được",
+    "startMs": 37160,
+    "endMs": 37320,
+    "timestampMs": 37240,
+    "confidence": 0.9797
+  },
+  {
+    "text": " cái,",
+    "startMs": 37320,
+    "endMs": 37580,
+    "timestampMs": 37450,
+    "confidence": 0.9946
+  },
+  {
+    "text": " nó",
+    "startMs": 37880,
+    "endMs": 37940,
+    "timestampMs": 37910,
+    "confidence": 0.986
+  },
+  {
+    "text": " biết",
+    "startMs": 37940,
+    "endMs": 38100,
+    "timestampMs": 38020,
+    "confidence": 0.9904
+  },
+  {
+    "text": " điều.",
+    "startMs": 38100,
+    "endMs": 38360,
+    "timestampMs": 38230,
+    "confidence": 0.8715
+  },
+  {
+    "text": " Nó",
+    "startMs": 38940,
+    "endMs": 39060,
+    "timestampMs": 39000,
+    "confidence": 0.964
+  },
+  {
+    "text": " chỉ",
+    "startMs": 39060,
+    "endMs": 39220,
+    "timestampMs": 39140,
+    "confidence": 0.9947
+  },
+  {
+    "text": " chui",
+    "startMs": 39220,
+    "endMs": 39460,
+    "timestampMs": 39340,
+    "confidence": 0.6839
+  },
+  {
+    "text": " vô",
+    "startMs": 39460,
+    "endMs": 39640,
+    "timestampMs": 39550,
+    "confidence": 0.9622
+  },
+  {
+    "text": " góc",
+    "startMs": 39640,
+    "endMs": 39760,
+    "timestampMs": 39700,
+    "confidence": 0.9301
+  },
+  {
+    "text": " trần",
+    "startMs": 39760,
+    "endMs": 39960,
+    "timestampMs": 39860,
+    "confidence": 0.8286
+  },
+  {
+    "text": " nhà",
+    "startMs": 39960,
+    "endMs": 40220,
+    "timestampMs": 40090,
+    "confidence": 0.9879
+  },
+  {
+    "text": " ngồi",
+    "startMs": 40220,
+    "endMs": 40420,
+    "timestampMs": 40320,
+    "confidence": 0.9541
+  },
+  {
+    "text": " im,",
+    "startMs": 40420,
+    "endMs": 40720,
+    "timestampMs": 40570,
+    "confidence": 0.8713
+  },
+  {
+    "text": " rảnh",
+    "startMs": 41140,
+    "endMs": 41300,
+    "timestampMs": 41220,
+    "confidence": 0.6616
+  },
+  {
+    "text": " thì",
+    "startMs": 41300,
+    "endMs": 41480,
+    "timestampMs": 41390,
+    "confidence": 0.8418
+  },
+  {
+    "text": " bắt",
+    "startMs": 41480,
+    "endMs": 41620,
+    "timestampMs": 41550,
+    "confidence": 0.9901
+  },
+  {
+    "text": " muỗi",
+    "startMs": 41620,
+    "endMs": 41820,
+    "timestampMs": 41720,
+    "confidence": 0.7798
+  },
+  {
+    "text": " miễn",
+    "startMs": 41820,
+    "endMs": 42080,
+    "timestampMs": 41950,
+    "confidence": 0.9945
+  },
+  {
+    "text": " phí",
+    "startMs": 42080,
+    "endMs": 42260,
+    "timestampMs": 42170,
+    "confidence": 0.9579
+  },
+  {
+    "text": " cho",
+    "startMs": 42260,
+    "endMs": 42400,
+    "timestampMs": 42330,
+    "confidence": 0.9931
+  },
+  {
+    "text": " mày.",
+    "startMs": 42400,
+    "endMs": 42580,
+    "timestampMs": 42490,
+    "confidence": 0.9287
+  },
+  {
+    "text": " Kiểu",
+    "startMs": 43020,
+    "endMs": 43240,
+    "timestampMs": 43130,
+    "confidence": 0.9202
+  },
+  {
+    "text": " thằng",
+    "startMs": 43240,
+    "endMs": 43380,
+    "timestampMs": 43310,
+    "confidence": 0.8965
+  },
+  {
+    "text": " bạn",
+    "startMs": 43380,
+    "endMs": 43580,
+    "timestampMs": 43480,
+    "confidence": 0.9984
+  },
+  {
+    "text": " cùng",
+    "startMs": 43580,
+    "endMs": 43760,
+    "timestampMs": 43670,
+    "confidence": 0.9743
+  },
+  {
+    "text": " phòng",
+    "startMs": 43760,
+    "endMs": 44000,
+    "timestampMs": 43880,
+    "confidence": 0.9728
+  },
+  {
+    "text": " hướng",
+    "startMs": 44000,
+    "endMs": 44240,
+    "timestampMs": 44120,
+    "confidence": 0.9849
+  },
+  {
+    "text": " nội,",
+    "startMs": 44240,
+    "endMs": 44520,
+    "timestampMs": 44380,
+    "confidence": 0.9881
+  },
+  {
+    "text": " nhưng",
+    "startMs": 44680,
+    "endMs": 44760,
+    "timestampMs": 44720,
+    "confidence": 0.9727
+  },
+  {
+    "text": " cực",
+    "startMs": 44760,
+    "endMs": 45120,
+    "timestampMs": 44940,
+    "confidence": 0.9829
+  },
+  {
+    "text": " kỳ",
+    "startMs": 45120,
+    "endMs": 45240,
+    "timestampMs": 45180,
+    "confidence": 0.8044
+  },
+  {
+    "text": " tử",
+    "startMs": 45240,
+    "endMs": 45440,
+    "timestampMs": 45340,
+    "confidence": 0.9677
+  },
+  {
+    "text": " tế.",
+    "startMs": 45440,
+    "endMs": 45660,
+    "timestampMs": 45550,
+    "confidence": 0.986
+  },
+  {
+    "text": " Còn",
+    "startMs": 46200,
+    "endMs": 46460,
+    "timestampMs": 46330,
+    "confidence": 0.7924
+  },
+  {
+    "text": " con",
+    "startMs": 46460,
+    "endMs": 46620,
+    "timestampMs": 46540,
+    "confidence": 0.4306
+  },
+  {
+    "text": " gián",
+    "startMs": 46620,
+    "endMs": 46820,
+    "timestampMs": 46720,
+    "confidence": 0.6729
+  },
+  {
+    "text": " thì",
+    "startMs": 46820,
+    "endMs": 46960,
+    "timestampMs": 46890,
+    "confidence": 0.9636
+  },
+  {
+    "text": " sao?",
+    "startMs": 46960,
+    "endMs": 47120,
+    "timestampMs": 47040,
+    "confidence": 0.998
+  },
+  {
+    "text": " Độc",
+    "startMs": 47680,
+    "endMs": 47920,
+    "timestampMs": 47800,
+    "confidence": 0.8135
+  },
+  {
+    "text": " thì",
+    "startMs": 47920,
+    "endMs": 48060,
+    "timestampMs": 47990,
+    "confidence": 0.9783
+  },
+  {
+    "text": " không",
+    "startMs": 48060,
+    "endMs": 48220,
+    "timestampMs": 48140,
+    "confidence": 0.9937
+  },
+  {
+    "text": " có,",
+    "startMs": 48220,
+    "endMs": 48500,
+    "timestampMs": 48360,
+    "confidence": 0.9976
+  },
+  {
+    "text": " nhưng",
+    "startMs": 48820,
+    "endMs": 48960,
+    "timestampMs": 48890,
+    "confidence": 0.9902
+  },
+  {
+    "text": " cái",
+    "startMs": 48960,
+    "endMs": 49060,
+    "timestampMs": 49010,
+    "confidence": 0.9833
+  },
+  {
+    "text": " thân",
+    "startMs": 49060,
+    "endMs": 49300,
+    "timestampMs": 49180,
+    "confidence": 0.9786
+  },
+  {
+    "text": " nó",
+    "startMs": 49300,
+    "endMs": 49460,
+    "timestampMs": 49380,
+    "confidence": 0.9338
+  },
+  {
+    "text": " như",
+    "startMs": 49460,
+    "endMs": 49600,
+    "timestampMs": 49530,
+    "confidence": 0.9879
+  },
+  {
+    "text": " bãi",
+    "startMs": 49600,
+    "endMs": 49820,
+    "timestampMs": 49710,
+    "confidence": 0.9707
+  },
+  {
+    "text": " rác",
+    "startMs": 49820,
+    "endMs": 49980,
+    "timestampMs": 49900,
+    "confidence": 0.8218
+  },
+  {
+    "text": " di",
+    "startMs": 49980,
+    "endMs": 50140,
+    "timestampMs": 50060,
+    "confidence": 0.6795
+  },
+  {
+    "text": " động.",
+    "startMs": 50140,
+    "endMs": 50320,
+    "timestampMs": 50230,
+    "confidence": 0.9789
+  },
+  {
+    "text": " Nết",
+    "startMs": 50820,
+    "endMs": 51060,
+    "timestampMs": 50940,
+    "confidence": 0.8753
+  },
+  {
+    "text": " nó",
+    "startMs": 51060,
+    "endMs": 51220,
+    "timestampMs": 51140,
+    "confidence": 0.9454
+  },
+  {
+    "text": " đã",
+    "startMs": 51220,
+    "endMs": 51340,
+    "timestampMs": 51280,
+    "confidence": 0.9423
+  },
+  {
+    "text": " dơ",
+    "startMs": 51340,
+    "endMs": 51680,
+    "timestampMs": 51510,
+    "confidence": 0.7326
+  },
+  {
+    "text": " rồi",
+    "startMs": 51680,
+    "endMs": 51840,
+    "timestampMs": 51760,
+    "confidence": 0.9601
+  },
+  {
+    "text": " còn",
+    "startMs": 51840,
+    "endMs": 51960,
+    "timestampMs": 51900,
+    "confidence": 0.994
+  },
+  {
+    "text": " hay",
+    "startMs": 51960,
+    "endMs": 52140,
+    "timestampMs": 52050,
+    "confidence": 0.9801
+  },
+  {
+    "text": " mất",
+    "startMs": 52140,
+    "endMs": 52320,
+    "timestampMs": 52230,
+    "confidence": 0.9651
+  },
+  {
+    "text": " dạy.",
+    "startMs": 52320,
+    "endMs": 52580,
+    "timestampMs": 52450,
+    "confidence": 0.9265
+  },
+  {
+    "text": " Tối",
+    "startMs": 53060,
+    "endMs": 53280,
+    "timestampMs": 53170,
+    "confidence": 0.9931
+  },
+  {
+    "text": " mày",
+    "startMs": 53280,
+    "endMs": 53440,
+    "timestampMs": 53360,
+    "confidence": 0.7405
+  },
+  {
+    "text": " đang",
+    "startMs": 53440,
+    "endMs": 53560,
+    "timestampMs": 53500,
+    "confidence": 0.9946
+  },
+  {
+    "text": " ngủ",
+    "startMs": 53560,
+    "endMs": 53760,
+    "timestampMs": 53660,
+    "confidence": 0.988
+  },
+  {
+    "text": " ngon,",
+    "startMs": 53760,
+    "endMs": 54040,
+    "timestampMs": 53900,
+    "confidence": 0.9827
+  },
+  {
+    "text": " nó",
+    "startMs": 54420,
+    "endMs": 54480,
+    "timestampMs": 54450,
+    "confidence": 0.9762
+  },
+  {
+    "text": " bò",
+    "startMs": 54480,
+    "endMs": 54740,
+    "timestampMs": 54610,
+    "confidence": 0.9665
+  },
+  {
+    "text": " lên",
+    "startMs": 54740,
+    "endMs": 54880,
+    "timestampMs": 54810,
+    "confidence": 0.9956
+  },
+  {
+    "text": " mặt",
+    "startMs": 54880,
+    "endMs": 55060,
+    "timestampMs": 54970,
+    "confidence": 0.9865
+  },
+  {
+    "text": " ỉa",
+    "startMs": 55060,
+    "endMs": 55440,
+    "timestampMs": 55250,
+    "confidence": 0.6837
+  },
+  {
+    "text": " một",
+    "startMs": 55440,
+    "endMs": 55540,
+    "timestampMs": 55490,
+    "confidence": 0.8559
+  },
+  {
+    "text": " phát,",
+    "startMs": 55540,
+    "endMs": 55820,
+    "timestampMs": 55680,
+    "confidence": 0.9783
+  },
+  {
+    "text": " đái",
+    "startMs": 55820,
+    "endMs": 56380,
+    "timestampMs": 56100,
+    "confidence": 0.4339
+  },
+  {
+    "text": " lên",
+    "startMs": 56380,
+    "endMs": 56480,
+    "timestampMs": 56430,
+    "confidence": 0.8632
+  },
+  {
+    "text": " trên",
+    "startMs": 56480,
+    "endMs": 56640,
+    "timestampMs": 56560,
+    "confidence": 0.9588
+  },
+  {
+    "text": " bàn",
+    "startMs": 56640,
+    "endMs": 56800,
+    "timestampMs": 56720,
+    "confidence": 0.8761
+  },
+  {
+    "text": " chải",
+    "startMs": 56800,
+    "endMs": 56980,
+    "timestampMs": 56890,
+    "confidence": 0.8917
+  },
+  {
+    "text": " đánh",
+    "startMs": 56980,
+    "endMs": 57120,
+    "timestampMs": 57050,
+    "confidence": 0.9891
+  },
+  {
+    "text": " răng,",
+    "startMs": 57120,
+    "endMs": 57360,
+    "timestampMs": 57240,
+    "confidence": 0.8185
+  },
+  {
+    "text": " tiện",
+    "startMs": 57660,
+    "endMs": 57880,
+    "timestampMs": 57770,
+    "confidence": 0.8952
+  },
+  {
+    "text": " mồm",
+    "startMs": 57880,
+    "endMs": 58120,
+    "timestampMs": 58000,
+    "confidence": 0.867
+  },
+  {
+    "text": " đớp",
+    "startMs": 58120,
+    "endMs": 58400,
+    "timestampMs": 58260,
+    "confidence": 0.9347
+  },
+  {
+    "text": " luôn",
+    "startMs": 58400,
+    "endMs": 58580,
+    "timestampMs": 58490,
+    "confidence": 0.8626
+  },
+  {
+    "text": " miếng",
+    "startMs": 58580,
+    "endMs": 58800,
+    "timestampMs": 58690,
+    "confidence": 0.8777
+  },
+  {
+    "text": " da",
+    "startMs": 58800,
+    "endMs": 58940,
+    "timestampMs": 58870,
+    "confidence": 0.9702
+  },
+  {
+    "text": " chết",
+    "startMs": 58940,
+    "endMs": 59180,
+    "timestampMs": 59060,
+    "confidence": 0.8315
+  },
+  {
+    "text": " trên",
+    "startMs": 59180,
+    "endMs": 59320,
+    "timestampMs": 59250,
+    "confidence": 0.984
+  },
+  {
+    "text": " môi",
+    "startMs": 59320,
+    "endMs": 59500,
+    "timestampMs": 59410,
+    "confidence": 0.9869
+  },
+  {
+    "text": " mày",
+    "startMs": 59500,
+    "endMs": 59680,
+    "timestampMs": 59590,
+    "confidence": 0.8805
+  },
+  {
+    "text": " cho",
+    "startMs": 59680,
+    "endMs": 59840,
+    "timestampMs": 59760,
+    "confidence": 0.8877
+  },
+  {
+    "text": " đỡ",
+    "startMs": 59840,
+    "endMs": 59960,
+    "timestampMs": 59900,
+    "confidence": 0.9464
+  },
+  {
+    "text": " buồn.",
+    "startMs": 59960,
+    "endMs": 60280,
+    "timestampMs": 60120,
+    "confidence": 0.9801
+  },
+  {
+    "text": " Phê",
+    "startMs": 60560,
+    "endMs": 60840,
+    "timestampMs": 60700,
+    "confidence": 0.7163
+  },
+  {
+    "text": " chưa?",
+    "startMs": 60840,
+    "endMs": 61040,
+    "timestampMs": 60940,
+    "confidence": 0.9673
+  },
+  {
+    "text": " Nhưng",
+    "startMs": 61760,
+    "endMs": 62000,
+    "timestampMs": 61880,
+    "confidence": 0.9608
+  },
+  {
+    "text": " tất",
+    "startMs": 62000,
+    "endMs": 62200,
+    "timestampMs": 62100,
+    "confidence": 0.9872
+  },
+  {
+    "text": " cả",
+    "startMs": 62200,
+    "endMs": 62460,
+    "timestampMs": 62330,
+    "confidence": 0.9997
+  },
+  {
+    "text": " mấy",
+    "startMs": 62460,
+    "endMs": 62640,
+    "timestampMs": 62550,
+    "confidence": 0.9743
+  },
+  {
+    "text": " cái",
+    "startMs": 62640,
+    "endMs": 62720,
+    "timestampMs": 62680,
+    "confidence": 0.9157
+  },
+  {
+    "text": " đó",
+    "startMs": 62720,
+    "endMs": 62880,
+    "timestampMs": 62800,
+    "confidence": 0.992
+  },
+  {
+    "text": " chưa",
+    "startMs": 62880,
+    "endMs": 63100,
+    "timestampMs": 62990,
+    "confidence": 0.9766
+  },
+  {
+    "text": " thấm",
+    "startMs": 63100,
+    "endMs": 63360,
+    "timestampMs": 63230,
+    "confidence": 0.9913
+  },
+  {
+    "text": " vào",
+    "startMs": 63360,
+    "endMs": 63500,
+    "timestampMs": 63430,
+    "confidence": 0.9944
+  },
+  {
+    "text": " đâu.",
+    "startMs": 63500,
+    "endMs": 63700,
+    "timestampMs": 63600,
+    "confidence": 0.9778
+  },
+  {
+    "text": " Cho",
+    "startMs": 64040,
+    "endMs": 64280,
+    "timestampMs": 64160,
+    "confidence": 0.9686
+  },
+  {
+    "text": " tới",
+    "startMs": 64280,
+    "endMs": 64420,
+    "timestampMs": 64350,
+    "confidence": 0.9927
+  },
+  {
+    "text": " khi",
+    "startMs": 64420,
+    "endMs": 64640,
+    "timestampMs": 64530,
+    "confidence": 0.9952
+  },
+  {
+    "text": " nó",
+    "startMs": 64640,
+    "endMs": 64840,
+    "timestampMs": 64740,
+    "confidence": 0.9527
+  },
+  {
+    "text": " BẬT",
+    "startMs": 64840,
+    "endMs": 65160,
+    "timestampMs": 65000,
+    "confidence": 0.7107
+  },
+  {
+    "text": " CÁNH.",
+    "startMs": 65160,
+    "endMs": 65440,
+    "timestampMs": 65300,
+    "confidence": 0.9616
+  },
+  {
+    "text": " Lúc",
+    "startMs": 65940,
+    "endMs": 66300,
+    "timestampMs": 66120,
+    "confidence": 0.9777
+  },
+  {
+    "text": " nó",
+    "startMs": 66300,
+    "endMs": 66440,
+    "timestampMs": 66370,
+    "confidence": 0.9814
+  },
+  {
+    "text": " bò",
+    "startMs": 66440,
+    "endMs": 66660,
+    "timestampMs": 66550,
+    "confidence": 0.9759
+  },
+  {
+    "text": " dưới",
+    "startMs": 66660,
+    "endMs": 66820,
+    "timestampMs": 66740,
+    "confidence": 0.915
+  },
+  {
+    "text": " đất,",
+    "startMs": 66820,
+    "endMs": 67000,
+    "timestampMs": 66910,
+    "confidence": 0.9968
+  },
+  {
+    "text": " mày",
+    "startMs": 67280,
+    "endMs": 67360,
+    "timestampMs": 67320,
+    "confidence": 0.9693
+  },
+  {
+    "text": " cầm",
+    "startMs": 67360,
+    "endMs": 67580,
+    "timestampMs": 67470,
+    "confidence": 0.9688
+  },
+  {
+    "text": " chiếc",
+    "startMs": 67580,
+    "endMs": 67780,
+    "timestampMs": 67680,
+    "confidence": 0.8444
+  },
+  {
+    "text": " dép",
+    "startMs": 67780,
+    "endMs": 67920,
+    "timestampMs": 67850,
+    "confidence": 0.5274
+  },
+  {
+    "text": " trên",
+    "startMs": 67920,
+    "endMs": 68120,
+    "timestampMs": 68020,
+    "confidence": 0.9917
+  },
+  {
+    "text": " tay,",
+    "startMs": 68120,
+    "endMs": 68320,
+    "timestampMs": 68220,
+    "confidence": 0.9845
+  },
+  {
+    "text": " cảm",
+    "startMs": 68720,
+    "endMs": 68900,
+    "timestampMs": 68810,
+    "confidence": 0.9938
+  },
+  {
+    "text": " giác",
+    "startMs": 68900,
+    "endMs": 69100,
+    "timestampMs": 69000,
+    "confidence": 0.9931
+  },
+  {
+    "text": " mình",
+    "startMs": 69100,
+    "endMs": 69300,
+    "timestampMs": 69200,
+    "confidence": 0.989
+  },
+  {
+    "text": " như",
+    "startMs": 69300,
+    "endMs": 69460,
+    "timestampMs": 69380,
+    "confidence": 0.5978
+  },
+  {
+    "text": " chiến",
+    "startMs": 69460,
+    "endMs": 69760,
+    "timestampMs": 69610,
+    "confidence": 0.9885
+  },
+  {
+    "text": " thần,",
+    "startMs": 69760,
+    "endMs": 69960,
+    "timestampMs": 69860,
+    "confidence": 0.9784
+  },
+  {
+    "text": " bất",
+    "startMs": 70240,
+    "endMs": 70320,
+    "timestampMs": 70280,
+    "confidence": 0.9942
+  },
+  {
+    "text": " khả",
+    "startMs": 70320,
+    "endMs": 70560,
+    "timestampMs": 70440,
+    "confidence": 0.9755
+  },
+  {
+    "text": " chiến",
+    "startMs": 70560,
+    "endMs": 70760,
+    "timestampMs": 70660,
+    "confidence": 0.991
+  },
+  {
+    "text": " bại.",
+    "startMs": 70760,
+    "endMs": 71000,
+    "timestampMs": 70880,
+    "confidence": 0.9702
+  },
+  {
+    "text": " Xong",
+    "startMs": 71400,
+    "endMs": 71660,
+    "timestampMs": 71530,
+    "confidence": 0.5727
+  },
+  {
+    "text": " tự",
+    "startMs": 71660,
+    "endMs": 71900,
+    "timestampMs": 71780,
+    "confidence": 0.9885
+  },
+  {
+    "text": " nhiên",
+    "startMs": 71900,
+    "endMs": 72160,
+    "timestampMs": 72030,
+    "confidence": 0.9978
+  },
+  {
+    "text": " nó",
+    "startMs": 72160,
+    "endMs": 72320,
+    "timestampMs": 72240,
+    "confidence": 0.8375
+  },
+  {
+    "text": " rè",
+    "startMs": 72320,
+    "endMs": 72560,
+    "timestampMs": 72440,
+    "confidence": 0.6877
+  },
+  {
+    "text": " rè",
+    "startMs": 72560,
+    "endMs": 72860,
+    "timestampMs": 72710,
+    "confidence": 0.9581
+  },
+  {
+    "text": " giương",
+    "startMs": 72860,
+    "endMs": 73140,
+    "timestampMs": 73000,
+    "confidence": 0.6188
+  },
+  {
+    "text": " đôi",
+    "startMs": 73140,
+    "endMs": 73280,
+    "timestampMs": 73210,
+    "confidence": 0.9868
+  },
+  {
+    "text": " cánh",
+    "startMs": 73280,
+    "endMs": 73520,
+    "timestampMs": 73400,
+    "confidence": 0.9951
+  },
+  {
+    "text": " lên,",
+    "startMs": 73520,
+    "endMs": 73680,
+    "timestampMs": 73600,
+    "confidence": 0.9945
+  },
+  {
+    "text": " bật",
+    "startMs": 74080,
+    "endMs": 74180,
+    "timestampMs": 74130,
+    "confidence": 0.9882
+  },
+  {
+    "text": " chế",
+    "startMs": 74180,
+    "endMs": 74360,
+    "timestampMs": 74270,
+    "confidence": 0.8855
+  },
+  {
+    "text": " độ",
+    "startMs": 74360,
+    "endMs": 74500,
+    "timestampMs": 74430,
+    "confidence": 0.9963
+  },
+  {
+    "text": " máy",
+    "startMs": 74500,
+    "endMs": 74700,
+    "timestampMs": 74600,
+    "confidence": 0.9227
+  },
+  {
+    "text": " bay",
+    "startMs": 74700,
+    "endMs": 74800,
+    "timestampMs": 74750,
+    "confidence": 0.9838
+  },
+  {
+    "text": " phản",
+    "startMs": 74800,
+    "endMs": 75040,
+    "timestampMs": 74920,
+    "confidence": 0.9765
+  },
+  {
+    "text": " lực",
+    "startMs": 75040,
+    "endMs": 75240,
+    "timestampMs": 75140,
+    "confidence": 0.9889
+  },
+  {
+    "text": " lao",
+    "startMs": 75240,
+    "endMs": 75580,
+    "timestampMs": 75410,
+    "confidence": 0.7605
+  },
+  {
+    "text": " thẳng",
+    "startMs": 75580,
+    "endMs": 75840,
+    "timestampMs": 75710,
+    "confidence": 0.9833
+  },
+  {
+    "text": " vô",
+    "startMs": 75840,
+    "endMs": 75940,
+    "timestampMs": 75890,
+    "confidence": 0.9461
+  },
+  {
+    "text": " mặt",
+    "startMs": 75940,
+    "endMs": 76100,
+    "timestampMs": 76020,
+    "confidence": 0.9918
+  },
+  {
+    "text": " mày.",
+    "startMs": 76100,
+    "endMs": 76320,
+    "timestampMs": 76210,
+    "confidence": 0.8215
+  },
+  {
+    "text": " Thề",
+    "startMs": 76780,
+    "endMs": 77100,
+    "timestampMs": 76940,
+    "confidence": 0.6347
+  },
+  {
+    "text": " luôn,",
+    "startMs": 77100,
+    "endMs": 77320,
+    "timestampMs": 77210,
+    "confidence": 0.9946
+  },
+  {
+    "text": " ông",
+    "startMs": 77820,
+    "endMs": 77940,
+    "timestampMs": 77880,
+    "confidence": 0.9378
+  },
+  {
+    "text": " nào",
+    "startMs": 77940,
+    "endMs": 78140,
+    "timestampMs": 78040,
+    "confidence": 0.9972
+  },
+  {
+    "text": " cao",
+    "startMs": 78140,
+    "endMs": 78420,
+    "timestampMs": 78280,
+    "confidence": 0.9777
+  },
+  {
+    "text": " mét",
+    "startMs": 78420,
+    "endMs": 78520,
+    "timestampMs": 78470,
+    "confidence": 0.6726
+  },
+  {
+    "text": " tám,",
+    "startMs": 78520,
+    "endMs": 78880,
+    "timestampMs": 78700,
+    "confidence": 0.6449
+  },
+  {
+    "text": " tập",
+    "startMs": 79040,
+    "endMs": 79120,
+    "timestampMs": 79080,
+    "confidence": 0.8436
+  },
+  {
+    "text": " gym",
+    "startMs": 79120,
+    "endMs": 79320,
+    "timestampMs": 79220,
+    "confidence": 0.1706
+  },
+  {
+    "text": " 6",
+    "startMs": 79320,
+    "endMs": 79600,
+    "timestampMs": 79460,
+    "confidence": 0.3848
+  },
+  {
+    "text": " múi",
+    "startMs": 79600,
+    "endMs": 79920,
+    "timestampMs": 79760,
+    "confidence": 0.8113
+  },
+  {
+    "text": " cỡ",
+    "startMs": 79920,
+    "endMs": 80060,
+    "timestampMs": 79990,
+    "confidence": 0.8949
+  },
+  {
+    "text": " nào,",
+    "startMs": 80060,
+    "endMs": 80280,
+    "timestampMs": 80170,
+    "confidence": 0.9953
+  },
+  {
+    "text": " lúc",
+    "startMs": 80680,
+    "endMs": 80800,
+    "timestampMs": 80740,
+    "confidence": 0.9899
+  },
+  {
+    "text": " đó",
+    "startMs": 80800,
+    "endMs": 80980,
+    "timestampMs": 80890,
+    "confidence": 0.9953
+  },
+  {
+    "text": " cũng",
+    "startMs": 80980,
+    "endMs": 81160,
+    "timestampMs": 81070,
+    "confidence": 0.9814
+  },
+  {
+    "text": " vứt",
+    "startMs": 81160,
+    "endMs": 81380,
+    "timestampMs": 81270,
+    "confidence": 0.9147
+  },
+  {
+    "text": " dép",
+    "startMs": 81380,
+    "endMs": 81580,
+    "timestampMs": 81480,
+    "confidence": 0.9602
+  },
+  {
+    "text": " hét",
+    "startMs": 81580,
+    "endMs": 81840,
+    "timestampMs": 81710,
+    "confidence": 0.9465
+  },
+  {
+    "text": " như",
+    "startMs": 81840,
+    "endMs": 82020,
+    "timestampMs": 81930,
+    "confidence": 0.8181
+  },
+  {
+    "text": " còi",
+    "startMs": 82020,
+    "endMs": 82240,
+    "timestampMs": 82130,
+    "confidence": 0.7999
+  },
+  {
+    "text": " cứu",
+    "startMs": 82240,
+    "endMs": 82420,
+    "timestampMs": 82330,
+    "confidence": 0.9898
+  },
+  {
+    "text": " hỏa.",
+    "startMs": 82420,
+    "endMs": 82740,
+    "timestampMs": 82580,
+    "confidence": 0.7562
+  },
+  {
+    "text": " Chốt",
+    "startMs": 82740,
+    "endMs": 83380,
+    "timestampMs": 83060,
+    "confidence": 0.7332
+  },
+  {
+    "text": " lại.",
+    "startMs": 83380,
+    "endMs": 83600,
+    "timestampMs": 83490,
+    "confidence": 0.9658
+  },
+  {
+    "text": " Nhện",
+    "startMs": 84160,
+    "endMs": 84480,
+    "timestampMs": 84320,
+    "confidence": 0.593
+  },
+  {
+    "text": " là",
+    "startMs": 84480,
+    "endMs": 84660,
+    "timestampMs": 84570,
+    "confidence": 0.9893
+  },
+  {
+    "text": " sát",
+    "startMs": 84660,
+    "endMs": 84920,
+    "timestampMs": 84790,
+    "confidence": 0.6367
+  },
+  {
+    "text": " thủ",
+    "startMs": 84920,
+    "endMs": 85200,
+    "timestampMs": 85060,
+    "confidence": 0.9274
+  },
+  {
+    "text": " nhưng",
+    "startMs": 85200,
+    "endMs": 85480,
+    "timestampMs": 85340,
+    "confidence": 0.6244
+  },
+  {
+    "text": " sống",
+    "startMs": 85480,
+    "endMs": 85760,
+    "timestampMs": 85620,
+    "confidence": 0.9756
+  },
+  {
+    "text": " có",
+    "startMs": 85760,
+    "endMs": 85920,
+    "timestampMs": 85840,
+    "confidence": 0.9913
+  },
+  {
+    "text": " tâm.",
+    "startMs": 85920,
+    "endMs": 86160,
+    "timestampMs": 86040,
+    "confidence": 0.9553
+  },
+  {
+    "text": " Còn",
+    "startMs": 86660,
+    "endMs": 86820,
+    "timestampMs": 86740,
+    "confidence": 0.8802
+  },
+  {
+    "text": " gián",
+    "startMs": 86820,
+    "endMs": 87140,
+    "timestampMs": 86980,
+    "confidence": 0.6848
+  },
+  {
+    "text": " là",
+    "startMs": 87140,
+    "endMs": 87360,
+    "timestampMs": 87250,
+    "confidence": 0.9842
+  },
+  {
+    "text": " thằng",
+    "startMs": 87360,
+    "endMs": 87580,
+    "timestampMs": 87470,
+    "confidence": 0.8051
+  },
+  {
+    "text": " súc",
+    "startMs": 87580,
+    "endMs": 87760,
+    "timestampMs": 87670,
+    "confidence": 0.6345
+  },
+  {
+    "text": " vật",
+    "startMs": 87760,
+    "endMs": 87960,
+    "timestampMs": 87860,
+    "confidence": 0.981
+  },
+  {
+    "text": " bất",
+    "startMs": 87960,
+    "endMs": 88220,
+    "timestampMs": 88090,
+    "confidence": 0.9888
+  },
+  {
+    "text": " tử",
+    "startMs": 88220,
+    "endMs": 88480,
+    "timestampMs": 88350,
+    "confidence": 0.9386
+  },
+  {
+    "text": " vừa",
+    "startMs": 88480,
+    "endMs": 89020,
+    "timestampMs": 88750,
+    "confidence": 0.7894
+  },
+  {
+    "text": " ở",
+    "startMs": 89020,
+    "endMs": 89180,
+    "timestampMs": 89100,
+    "confidence": 0.9904
+  },
+  {
+    "text": " dơ",
+    "startMs": 89180,
+    "endMs": 89440,
+    "timestampMs": 89310,
+    "confidence": 0.6006
+  },
+  {
+    "text": " vừa",
+    "startMs": 89440,
+    "endMs": 89780,
+    "timestampMs": 89610,
+    "confidence": 0.8346
+  },
+  {
+    "text": " biết",
+    "startMs": 89780,
+    "endMs": 89900,
+    "timestampMs": 89840,
+    "confidence": 0.8115
+  },
+  {
+    "text": " bay.",
+    "startMs": 89900,
+    "endMs": 90080,
+    "timestampMs": 89990,
+    "confidence": 0.9877
+  },
+  {
+    "text": " Giờ",
+    "startMs": 90680,
+    "endMs": 90880,
+    "timestampMs": 90780,
+    "confidence": 0.9121
+  },
+  {
+    "text": " chọn",
+    "startMs": 90880,
+    "endMs": 91060,
+    "timestampMs": 90970,
+    "confidence": 0.9337
+  },
+  {
+    "text": " lại",
+    "startMs": 91060,
+    "endMs": 91240,
+    "timestampMs": 91150,
+    "confidence": 0.9949
+  },
+  {
+    "text": " đi.",
+    "startMs": 91240,
+    "endMs": 91380,
+    "timestampMs": 91310,
+    "confidence": 0.9124
+  },
+  {
+    "text": " Ngủ",
+    "startMs": 91820,
+    "endMs": 92060,
+    "timestampMs": 91940,
+    "confidence": 0.8774
+  },
+  {
+    "text": " với",
+    "startMs": 92060,
+    "endMs": 92180,
+    "timestampMs": 92120,
+    "confidence": 0.9616
+  },
+  {
+    "text": " con",
+    "startMs": 92180,
+    "endMs": 92300,
+    "timestampMs": 92240,
+    "confidence": 0.9973
+  },
+  {
+    "text": " nhện",
+    "startMs": 92300,
+    "endMs": 92560,
+    "timestampMs": 92430,
+    "confidence": 0.9135
+  },
+  {
+    "text": " ngồi",
+    "startMs": 92560,
+    "endMs": 92760,
+    "timestampMs": 92660,
+    "confidence": 0.8969
+  },
+  {
+    "text": " im",
+    "startMs": 92760,
+    "endMs": 92960,
+    "timestampMs": 92860,
+    "confidence": 0.8866
+  },
+  {
+    "text": " trong",
+    "startMs": 92960,
+    "endMs": 93120,
+    "timestampMs": 93040,
+    "confidence": 0.988
+  },
+  {
+    "text": " góc",
+    "startMs": 93120,
+    "endMs": 93360,
+    "timestampMs": 93240,
+    "confidence": 0.9378
+  },
+  {
+    "text": " hay",
+    "startMs": 93360,
+    "endMs": 93760,
+    "timestampMs": 93560,
+    "confidence": 0.6152
+  },
+  {
+    "text": " con",
+    "startMs": 93760,
+    "endMs": 93920,
+    "timestampMs": 93840,
+    "confidence": 0.9424
+  },
+  {
+    "text": " gián",
+    "startMs": 93920,
+    "endMs": 94200,
+    "timestampMs": 94060,
+    "confidence": 0.9767
+  },
+  {
+    "text": " đang",
+    "startMs": 94200,
+    "endMs": 94340,
+    "timestampMs": 94270,
+    "confidence": 0.9814
+  },
+  {
+    "text": " lượn",
+    "startMs": 94340,
+    "endMs": 94640,
+    "timestampMs": 94490,
+    "confidence": 0.8763
+  },
+  {
+    "text": " vù",
+    "startMs": 94640,
+    "endMs": 94840,
+    "timestampMs": 94740,
+    "confidence": 0.8007
+  },
+  {
+    "text": " vù",
+    "startMs": 94840,
+    "endMs": 95040,
+    "timestampMs": 94940,
+    "confidence": 0.9734
+  },
+  {
+    "text": " trên",
+    "startMs": 95040,
+    "endMs": 95180,
+    "timestampMs": 95110,
+    "confidence": 0.9935
+  },
+  {
+    "text": " đầu",
+    "startMs": 95180,
+    "endMs": 95360,
+    "timestampMs": 95270,
+    "confidence": 0.9928
+  },
+  {
+    "text": " mày.",
+    "startMs": 95360,
+    "endMs": 95520,
+    "timestampMs": 95440,
+    "confidence": 0.5627
+  },
+  {
+    "text": " Comment",
+    "startMs": 95980,
+    "endMs": 96260,
+    "timestampMs": 96120,
+    "confidence": 0.7778
+  },
+  {
+    "text": " bên",
+    "startMs": 96260,
+    "endMs": 96500,
+    "timestampMs": 96380,
+    "confidence": 0.9831
+  },
+  {
+    "text": " dưới,",
+    "startMs": 96500,
+    "endMs": 96820,
+    "timestampMs": 96660,
+    "confidence": 0.9806
+  },
+  {
+    "text": " tao",
+    "startMs": 97080,
+    "endMs": 97180,
+    "timestampMs": 97130,
+    "confidence": 0.4562
+  },
+  {
+    "text": " cá",
+    "startMs": 97180,
+    "endMs": 97420,
+    "timestampMs": 97300,
+    "confidence": 0.5998
+  },
+  {
+    "text": " 90",
+    "startMs": 97420,
+    "endMs": 97780,
+    "timestampMs": 97600,
+    "confidence": 0.8556
+  },
+  {
+    "text": " %",
+    "startMs": 97780,
+    "endMs": 98220,
+    "timestampMs": 98000,
+    "confidence": 0.9095
+  },
+  {
+    "text": " chọn",
+    "startMs": 98220,
+    "endMs": 98500,
+    "timestampMs": 98360,
+    "confidence": 0.9573
+  },
+  {
+    "text": " giống",
+    "startMs": 98500,
+    "endMs": 98660,
+    "timestampMs": 98580,
+    "confidence": 0.9527
+  },
+  {
+    "text": " nhau.",
+    "startMs": 98660,
+    "endMs": 98900,
+    "timestampMs": 98780,
+    "confidence": 0.9885
+  }
+]

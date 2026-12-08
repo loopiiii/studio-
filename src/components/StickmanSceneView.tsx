@@ -38,21 +38,34 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
   isVertical,
   defaultBackground,
 }) => {
+  const isFullBroll =
+    scene.layout === "broll-full" && Boolean(scene.background?.video);
+
   const hasPopup = Boolean(
     scene.popup &&
-      (scene.popup.title || scene.popup.subtitle || scene.popup.image || scene.popup.badge)
+      (scene.popup.title ||
+        scene.popup.subtitle ||
+        scene.popup.image ||
+        scene.popup.video ||
+        scene.popup.badge)
   );
+  const hasPopupVideo = Boolean(scene.popup?.video);
 
   // Adaptive character sizing & positioning for 16:9 vs 9:16
   const charSize = isVertical
-    ? hasPopup
-      ? 500
-      : 620
-    : hasPopup
-      ? 470
-      : 540;
+    ? hasPopupVideo
+      ? 390
+      : hasPopup
+        ? 480
+        : 620
+    : hasPopupVideo
+      ? 430
+      : hasPopup
+        ? 470
+        : 540;
 
-  const charPos = scene.character.position ?? (hasPopup && !isVertical ? "left" : "center");
+  const charPos =
+    scene.character.position ?? (hasPopup && !isVertical ? "left" : "center");
 
   return (
     <AbsoluteFill>
@@ -60,9 +73,60 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
         <SceneBackground
           background={scene.background}
           fallbackColor={defaultBackground}
+          isFullBroll={isFullBroll}
         />
 
-        {isVertical ? (
+        {isFullBroll ? (
+          /* FULL-BLEED B-ROLL CUTAWAY (with optional top badge & corner Stickman PiP) */
+          <AbsoluteFill>
+            {hasPopup && scene.popup ? (
+              <div
+                style={{
+                  position: "absolute",
+                  top: isVertical ? 175 : 54,
+                  left: isVertical ? 84 : 110,
+                  right: isVertical ? 84 : 110,
+                  display: "flex",
+                  justifyContent: "center",
+                  zIndex: 25,
+                }}
+              >
+                <ScenePopup popup={scene.popup} isVertical={isVertical} />
+              </div>
+            ) : null}
+
+            {scene.showCharacterInBroll !== false ? (
+              <div
+                style={{
+                  position: "absolute",
+                  bottom: isVertical ? 470 : 195,
+                  right: isVertical ? 44 : 74,
+                  width: isVertical ? 260 : 250,
+                  height: isVertical ? 260 : 250,
+                  borderRadius: "50%",
+                  backgroundColor: "rgba(255, 253, 245, 0.94)",
+                  border: "7px solid #18181b",
+                  boxShadow: "10px 10px 0px #18181b",
+                  overflow: "hidden",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  paddingTop: 42,
+                  zIndex: 25,
+                }}
+              >
+                <StickmanCharacter
+                  character={{
+                    ...scene.character,
+                    scale: (scene.character.scale ?? 1) * 0.95,
+                  }}
+                  size={isVertical ? 220 : 210}
+                  sceneId={scene.id}
+                />
+              </div>
+            ) : null}
+          </AbsoluteFill>
+        ) : isVertical ? (
           /* VERTICAL 9:16 LAYOUT (TikTok / Reels / Shorts) */
           <AbsoluteFill
             style={{
@@ -70,11 +134,11 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
               flexDirection: "column",
               alignItems: "center",
               justifyContent: "flex-start",
-              paddingTop: 225,
+              paddingTop: hasPopupVideo ? 165 : 225,
               paddingBottom: 420,
-              paddingLeft: 96,
-              paddingRight: 96,
-              gap: 36,
+              paddingLeft: 84,
+              paddingRight: 84,
+              gap: hasPopupVideo ? 22 : 36,
             }}
           >
             {hasPopup && scene.popup ? (
@@ -115,16 +179,16 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
               flexDirection: charPos === "right" ? "row-reverse" : "row",
               alignItems: "center",
               justifyContent: hasPopup ? "space-between" : "center",
-              paddingLeft: 130,
-              paddingRight: 130,
-              paddingTop: 60,
+              paddingLeft: 110,
+              paddingRight: 110,
+              paddingTop: 52,
               paddingBottom: 175,
-              gap: 64,
+              gap: 54,
             }}
           >
             <div
               style={{
-                flex: hasPopup ? "0 0 42%" : "1",
+                flex: hasPopup ? (hasPopupVideo ? "0 0 36%" : "0 0 42%") : "1",
                 display: "flex",
                 alignItems: "center",
                 justifyContent:
@@ -146,7 +210,7 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
             {hasPopup && scene.popup ? (
               <div
                 style={{
-                  flex: "0 0 54%",
+                  flex: hasPopupVideo ? "0 0 60%" : "0 0 54%",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",

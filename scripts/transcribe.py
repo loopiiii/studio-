@@ -113,6 +113,29 @@ def resolve_output_path(
     return lang_dir / "captions.json", f"{episode_id}/{lang}"
 
 
+def decode_audio_16k_mono(audio_path: Path):
+    """
+    Decode audio to 16kHz mono float32 numpy array via PyAV.
+    Avoids faster-whisper's deprecated `metadata_errors` kwarg on PyAV >= 19.
+    """
+    import av
+    import numpy as np
+
+    resampler = av.audio.resampler.AudioResampler(
+        format="fltp", layout="mono", rate=16000
+    )
+    chunks = []
+    with av.open(str(audio_path)) as container:
+        for frame in container.decode(audio=0):
+            for resampled in resampler.resample(frame):
+                chunks.append(resampled.to_ndarray()[0])
+        for resampled in resampler.resample(None):
+            chunks.append(resampled.to_ndarray()[0])
+    if not chunks:
+        return np.zeros(0, dtype=np.float32)
+    return np.concatenate(chunks).astype(np.float32)
+
+
 def main() -> None:
     active_ep, active_lang = get_active_selection()
     default_episode = os.environ.get("EPISODE") or active_ep
@@ -198,8 +221,9 @@ def main() -> None:
     )
 
     model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    audio_samples = decode_audio_16k_mono(audio_path)
     segments, info = model.transcribe(
-        str(audio_path),
+        audio_samples,
         language=whisper_lang,
         word_timestamps=True,
         vad_filter=True,

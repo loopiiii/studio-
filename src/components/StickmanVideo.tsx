@@ -1,11 +1,50 @@
 import React from "react";
 import { Audio } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
-import { AbsoluteFill, Sequence, staticFile, useVideoConfig } from "remotion";
+import {
+  AbsoluteFill,
+  interpolate,
+  Sequence,
+  staticFile,
+  useVideoConfig,
+} from "remotion";
 import type { StoryboardData } from "../types/storyboard";
 import { StickmanSceneView } from "./StickmanSceneView";
 import { TikTokCaptions } from "./TikTokCaptions";
 import { DISPLAY_FONT } from "../lib/fonts";
+
+const BackgroundMusic: React.FC<{ src: string; baseVolume: number }> = ({
+  src,
+  baseVolume,
+}) => {
+  const { fps, durationInFrames } = useVideoConfig();
+  const fadeInFrames = Math.round(0.4 * fps);
+  const fadeOutFrames = Math.round(2.0 * fps);
+  const fadeOutStart = Math.max(fadeInFrames, durationInFrames - fadeOutFrames);
+
+  return (
+    <Audio
+      src={staticFile(src)}
+      loop
+      volume={(f) => {
+        const fadeIn = interpolate(f, [0, fadeInFrames], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const fadeOut = interpolate(
+          f,
+          [fadeOutStart, durationInFrames],
+          [1, 0],
+          {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          }
+        );
+        return baseVolume * fadeIn * fadeOut;
+      }}
+    />
+  );
+};
 
 export type StickmanVideoProps = {
   storyboard: StoryboardData;
@@ -43,12 +82,11 @@ export const StickmanVideo: React.FC<StickmanVideoProps> = ({
         />
       ) : null}
 
-      {/* Optional Background Music track (stored on Google Drive 01_Assets/music) */}
+      {/* Optional Background Music track (stored on Google Drive 01_Assets/music) with smooth fade-out */}
       {storyboard.audio?.bgm?.src ? (
-        <Audio
-          src={staticFile(storyboard.audio.bgm.src)}
-          volume={storyboard.audio.bgm.volume ?? 0.18}
-          loop
+        <BackgroundMusic
+          src={storyboard.audio.bgm.src}
+          baseVolume={storyboard.audio.bgm.volume ?? 0.12}
         />
       ) : null}
 
