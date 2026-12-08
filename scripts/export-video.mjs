@@ -3,8 +3,9 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import {
   getDriveConfig,
-  parseEpisodeFromArgs,
+  parseEpisodeAndLangFromArgs,
   PROJECT_ROOT,
+  SUPPORTED_LANGS,
 } from "./drive-config.mjs";
 
 const TARGETS = {
@@ -78,20 +79,25 @@ function main() {
     }
   }
 
-  // Optional episode selector: `npm run export:9x16 -- ep01`, `--episode ep01`, or `EPISODE=ep01`
-  const restArgs = process.argv.slice(3);
-  const positionalEpisode = restArgs.find((a) => !a.startsWith("-"));
-  const requestedEpisode =
-    parseEpisodeFromArgs(restArgs) || positionalEpisode || undefined;
+  // Supports: `npm run export:9x16 -- ep01 en`, `ep01/en`, `--episode ep01 --lang en`, or `EPISODE=ep01 VIDEO_LANG=en`
+  const { episodeId: requestedEpisode, lang: requestedLang } =
+    parseEpisodeAndLangFromArgs(process.argv.slice(3));
 
-  const cfg = getDriveConfig(requestedEpisode);
+  if (requestedLang && !SUPPORTED_LANGS.has(requestedLang)) {
+    console.error(
+      `[ERROR] Ngôn ngữ "${requestedLang}" không hợp lệ. Chỉ hỗ trợ: vi, en`
+    );
+    process.exit(1);
+  }
+
+  const cfg = getDriveConfig(requestedEpisode || undefined, requestedLang || undefined);
   if (!fs.existsSync(cfg.driveRoot)) {
     console.error(`[ERROR] Không tìm thấy thư mục Google Drive: ${cfg.driveRoot}`);
     process.exit(1);
   }
   if (!fs.existsSync(cfg.storyboardPath)) {
     console.error(
-      `[ERROR] Không tìm thấy tập "${cfg.episodeId}" tại ${cfg.storyboardPath}`
+      `[ERROR] Không tìm thấy tập "${cfg.episodeId}/${cfg.lang}" tại ${cfg.storyboardPath}`
     );
     process.exit(1);
   }
@@ -104,14 +110,21 @@ function main() {
     ? JSON.parse(fs.readFileSync(cfg.captionsPath, "utf8"))
     : [];
 
-  const projectSlug = slugify(storyboard?.meta?.projectName || cfg.episodeId);
+  const rawSlug = slugify(storyboard?.meta?.projectName || cfg.episodeId);
+  const langTag = (cfg.lang || "vi").toUpperCase();
+  const baseSlug = rawSlug.toUpperCase().endsWith(`_${langTag}`)
+    ? rawSlug.slice(0, -(langTag.length + 1))
+    : rawSlug;
+
   const remotionBin = path.join(PROJECT_ROOT, "node_modules", ".bin", "remotion");
   const timestamp = getTimestamp();
   const exportedFiles = [];
 
-  // Pass episode data via temporary props JSON so any episode can be rendered
-  // directly without modifying src/data/active-episode.ts
-  const propsFilePath = path.join(cfg.tmpOutDir, `props_${cfg.episodeId}.json`);
+  // Pass episode + language data via temporary props JSON without modifying active-episode.ts
+  const propsFilePath = path.join(
+    cfg.tmpOutDir,
+    `props_${cfg.episodeId}_${cfg.lang}.json`
+  );
   fs.writeFileSync(
     propsFilePath,
     JSON.stringify({ storyboard, captions }),
@@ -119,15 +132,19 @@ function main() {
   );
 
   try {
-    console.log(`[EPISODE] Đang xuất tập: ${cfg.episodeId}`);
+    console.log(
+      `[EPISODE] Đang xuất tập: ${cfg.episodeId}/${cfg.lang}${
+        cfg.isLegacyFlat ? " (fallback đơn ngữ)" : ""
+      }`
+    );
     for (const mode of modes) {
       const { compositionId, suffix } = TARGETS[mode];
-      const fileName = `${projectSlug}_${suffix}_${timestamp}.mp4`;
+      const fileName = `${baseSlug}_${langTag}_${suffix}_${timestamp}.mp4`;
       const tmpFilePath = path.join(cfg.tmpOutDir, fileName);
       const finalDrivePath = path.join(cfg.exportsDir, fileName);
 
       console.log(
-        `\n[RENDER] Đang render ${compositionId} (${suffix}) -> tmp_out/${fileName}`
+        `\n[RENDER] Đang render ${compositionId} (${suffix}, ${langTag}) -> tmp_out/${fileName}`
       );
       const res = spawnSync(
         remotionBin,
@@ -176,7 +193,7 @@ function main() {
     }
   }
 
-  console.log(`\n=== EXPORT HOÀN TẤT (Tập: ${cfg.episodeId}) ===`);
+  console.log(`\n=== EXPORT HOÀN TẤT (Tập: ${cfg.episodeId}/${cfg.lang}) ===`);
   for (const item of exportedFiles) {
     console.log(`- ${item.compositionId}: ${item.path} (${item.size})`);
   }

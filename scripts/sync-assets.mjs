@@ -2,15 +2,13 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   getDriveConfig,
-  parseEpisodeFromArgs,
+  parseEpisodeAndLangFromArgs,
   resolveUnicodePath,
 } from "./drive-config.mjs";
 
-const positionalEp = process.argv
-  .slice(2)
-  .find((arg) => !arg.startsWith("-"));
-const requestedEpisode = parseEpisodeFromArgs() || positionalEp || undefined;
-const cfg = getDriveConfig(requestedEpisode);
+const { episodeId: requestedEpisode, lang: requestedLang } =
+  parseEpisodeAndLangFromArgs(process.argv.slice(2));
+const cfg = getDriveConfig(requestedEpisode || undefined, requestedLang || undefined);
 const syncedRoot = path.join(cfg.publicDir, "_synced_assets");
 const isClean = process.argv.includes("--clean");
 
@@ -75,7 +73,7 @@ if (isClean) {
 
 if (!fs.existsSync(cfg.storyboardPath)) {
   console.error(
-    `[ERROR] Không tìm thấy storyboard cho tập "${cfg.episodeId}": ${cfg.storyboardPath}`
+    `[ERROR] Không tìm thấy storyboard cho tập "${cfg.episodeId}/${cfg.lang}": ${cfg.storyboardPath}`
   );
   process.exit(1);
 }
@@ -87,7 +85,7 @@ cleanSyncedAssets();
 
 if (refs.length === 0) {
   console.log(
-    `[SYNC] Tập "${cfg.episodeId}" chỉ dùng SVG tích hợp, không cần copy asset nào từ Drive.`
+    `[SYNC] Tập "${cfg.episodeId}/${cfg.lang}" chỉ dùng SVG tích hợp, không cần copy asset nào từ Drive.`
   );
   process.exit(0);
 }
@@ -110,5 +108,5 @@ for (const ref of refs) {
 }
 
 console.log(
-  `[DONE] Tập "${cfg.episodeId}": Synced ${copied} file(s), missing ${missing} file(s).`
+  `[DONE] Tập "${cfg.episodeId}/${cfg.lang}": Synced ${copied} file(s), missing ${missing} file(s).`
 );

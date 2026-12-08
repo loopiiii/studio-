@@ -11,17 +11,19 @@ Khi người dùng gửi **kịch bản + file giọng đọc** (trong Google Dr
   - `01_Assets/` → symlink tại `public/drive_assets/` (dùng prefix `"drive_assets/..."` trong JSON)
   - `02_Scripts_Voice/` → symlink tại `public/drive_voice/` (dùng prefix `"drive_voice/..."` trong JSON)
   - `03_Exports/` → nơi chứa file `.mp4` thành phẩm sau khi render (thư mục `tmp_out/` trên Mac tự động bị xóa sạch sau mỗi lần export).
-- **Quản lý nhiều tập (Multi-Episode)** trong `src/data/episodes/<episode-id>/`:
-  - Mỗi tập nằm trong một thư mục riêng (`demo`, `ep01`, `ep02`...) gồm `storyboard.json` và `captions.json` — không bao giờ ghi đè tập cũ.
-  - Tập đang kích hoạt cho Remotion Studio nằm tại `src/data/active-episode.ts` (đổi/tạo tập mới bằng `npm run episode -- <episode-id>`).
-- **2 Composition dùng CHUNG 1 file `storyboard.json` của tập đang chọn**:
+- **Quản lý nhiều tập & song ngữ 2 thị trường (`en` Global / `vi` Việt Nam)** trong `src/data/episodes/<episode-id>/<lang>/`:
+  - Mỗi tập tách biệt hoàn toàn theo ngôn ngữ (ví dụ `src/data/episodes/ep01/en/` và `src/data/episodes/ep01/vi/`), mỗi thư mục chứa `storyboard.json` và `captions.json` riêng — không bao giờ ghi đè nhau.
+  - Nếu một tập chỉ có 1 ngôn ngữ dạng phẳng (`src/data/episodes/<id>/storyboard.json`), hệ thống tự động fallback đọc bình thường.
+  - Tập + ngôn ngữ đang kích hoạt cho Remotion Studio lưu tại `src/data/active-episode.ts` (đổi/tạo mới bằng `npm run episode -- <episode-id> <en|vi>` hoặc `<episode-id>/<lang>`).
+- **2 Composition dùng CHUNG 1 file `storyboard.json` của tập & ngôn ngữ đang chọn**:
   - `StickmanLandscape` (`1920x1080`, `30fps` — YouTube)
   - `StickmanVertical` (`1080x1920`, `30fps` — TikTok / Reels / Shorts)
+- **Tên file xuất trên `03_Exports/`** tự động gắn hậu tố ngôn ngữ `_EN` hoặc `_VI` (ví dụ `ep01_EN_9x16_20261208_220000.mp4`, `ep01_VI_16x9_20261208_220000.mp4`).
 - Tổng thời lượng video tự động tính bằng tổng `durationInSeconds` của tất cả các scene trong `storyboard.json`.
 
 ---
 
-## 2. Cấu trúc chuẩn `src/data/episodes/<episode-id>/storyboard.json`
+## 2. Cấu trúc chuẩn `src/data/episodes/<episode-id>/<lang>/storyboard.json`
 
 ```json
 {
@@ -143,18 +145,25 @@ Khi người dùng gửi **kịch bản + file giọng đọc** (trong Google Dr
 
 ## 4. Quy trình 3 Bước cho AI Director (Khi nhận Kịch bản + Giọng đọc)
 
-1. **Bước 1 — Tạo/chọn tập & Tách Timestamp giọng đọc (`captions.json`)**:
-   - Tạo và kích hoạt thư mục tập mới (ví dụ `ep01`): `npm run episode -- ep01` (tự tạo `src/data/episodes/ep01/` và trỏ `src/data/active-episode.ts` sang `ep01`).
+1. **Bước 1 — Tạo/chọn tập theo ngôn ngữ (`en` hoặc `vi`) & Tách Timestamp (`captions.json`)**:
+   - Tạo và kích hoạt bản ngôn ngữ cần làm:
+     - Bản Global (Tiếng Anh): `npm run episode -- ep01 en` → tạo `src/data/episodes/ep01/en/`
+     - Bản Việt Nam (Tiếng Việt): `npm run episode -- ep01 vi` → tạo `src/data/episodes/ep01/vi/`
    - Kiểm tra file audio trong Google Drive `02_Scripts_Voice/`.
-   - Chạy `npm run transcribe -- <ten_file.mp3> --episode ep01` để sinh `src/data/episodes/ep01/captions.json` chuẩn từng từ và lấy bảng timeline từng câu.
-2. **Bước 2 — Đạo diễn & Dựng `src/data/episodes/<episode-id>/storyboard.json`**:
+   - Chạy tách timestamp đúng ngôn ngữ:
+     - Tiếng Anh: `npm run transcribe -- ep01_en.mp3 --episode ep01 --lang en`
+     - Tiếng Việt: `npm run transcribe -- ep01_vi.mp3 --episode ep01 --lang vi`
+2. **Bước 2 — Đạo diễn & Dựng `src/data/episodes/<episode-id>/<lang>/storyboard.json`**:
    - Gán `audio.voiceover = "drive_voice/<ten_file.mp3>"`.
    - Cắt kịch bản thành các scene ngắn **1.5s – 3.5s/scene** khớp sát timestamp trong `captions.json` (tổng thời lượng các scene ≥ tổng thời lượng audio).
    - **Nguyên tắc giữ chân người xem (Retention)**:
      - Đổi biểu cảm (`explaining` → `smug` → `shocked` → `angry`) liên tục mỗi 2–3 giây.
      - Mọi câu punchline bắt buộc có combo: `expression: "angry" | "shocked" | "smug"` + `camera.zoom: "punch-in"` + `camera.shake.enabled: true` + `sfx: [{ "name": "boom" }]` + `character.scale: 1.2`.
-     - Popup text ngắn gọn (≤ 6 từ cho `title`) để không bị chật trên khung dọc `9:16`.
-3. **Bước 3 — Kiểm tra & Xuất thành phẩm**:
+     - Popup text ngắn gọn (≤ 6 từ cho `title`) theo đúng ngôn ngữ của thị trường (`en` hoặc `vi`) để không bị chật trên khung dọc `9:16`.
+3. **Bước 3 — Kiểm tra & Xuất thành phẩm riêng từng thị trường**:
    - Chạy `npm run lint` để đảm bảo không lỗi cú pháp.
    - Mở `npm run dev` (Remotion Studio) cho người dùng xem trước cả `StickmanLandscape` và `StickmanVertical`.
-   - Khi người dùng chốt, chạy `npm run export:9x16 -- ep01`, `npm run export:16x9 -- ep01`, hoặc `npm run export:all -- ep01` (hoặc bỏ trống mã tập để xuất tập đang active) — video sẽ xuất thẳng sang `DRIVE_ROOT/03_Exports/` và tự dọn sạch `tmp_out/`.
+   - Xuất riêng từng bản mà không cần đổi `active-episode.ts`:
+     - Bản Tiếng Anh: `npm run export:all -- ep01 en` (hoặc `ep01/en`) → tự xuất `..._EN_16x9_...mp4` & `..._EN_9x16_...mp4` vào `03_Exports/`
+     - Bản Tiếng Việt: `npm run export:all -- ep01 vi` (hoặc `ep01/vi`) → tự xuất `..._VI_16x9_...mp4` & `..._VI_9x16_...mp4` vào `03_Exports/`
+     - Thư mục tạm `tmp_out/` luôn tự động được xóa sạch sau mỗi lần xuất.

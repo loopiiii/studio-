@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
 Transcribe voiceover audio (.mp3/.wav/.m4a) from Google Drive (02_Scripts_Voice/)
-into Remotion-compatible word-level captions at src/data/episodes/<episode-id>/captions.json.
+into Remotion-compatible word-level captions at:
+  src/data/episodes/<episode-id>/<lang>/captions.json
+(with automatic fallback to src/data/episodes/<episode-id>/captions.json for single-language episodes).
 
 Usage:
-  .venv/bin/python scripts/transcribe.py                          # Active episode + newest audio
-  .venv/bin/python scripts/transcribe.py ep01.mp3 -e ep01         # Specific file & episode
-  .venv/bin/python scripts/transcribe.py /path/to/a.wav --episode ep02 --model small --lang vi
+  .venv/bin/python scripts/transcribe.py                                  # Active episode/lang + newest audio
+  .venv/bin/python scripts/transcribe.py ep01_en.mp3 -e ep01 -l en        # Global English version
+  .venv/bin/python scripts/transcribe.py ep01_vi.mp3 -e ep01/vi           # Shorthand episode/lang
 """
 
 import argparse
@@ -27,13 +29,18 @@ DEFAULT_DRIVE_ROOT = (
 AUDIO_EXTS = {".mp3", ".wav", ".m4a", ".flac", ".ogg", ".aac"}
 
 
-def get_active_episode() -> str:
+def get_active_selection() -> tuple[str, str]:
+    episode = "demo"
+    lang = "vi"
     if ACTIVE_EPISODE_FILE.exists():
         text = ACTIVE_EPISODE_FILE.read_text(encoding="utf-8")
-        m = re.search(r'ACTIVE_EPISODE\s*=\s*["\']([^"\']+)["\']', text)
-        if m:
-            return m.group(1)
-    return "demo"
+        m_ep = re.search(r'ACTIVE_EPISODE\s*=\s*["\']([^"\']+)["\']', text)
+        m_lang = re.search(r'ACTIVE_LANG\s*=\s*["\']([^"\']+)["\']', text)
+        if m_ep:
+            episode = m_ep.group(1)
+        if m_lang:
+            lang = m_lang.group(1).lower()
+    return episode, lang
 
 
 def parse_env_drive_root() -> str:
@@ -89,11 +96,32 @@ def find_audio_file(input_arg: str | None, voice_dir: Path) -> Path:
     return candidates[0]
 
 
+def resolve_output_path(
+    episode_id: str, lang: str, explicit_lang: bool, custom_out: str | None
+) -> tuple[Path, str]:
+    if custom_out:
+        return Path(custom_out), f"{episode_id}/{lang}"
+
+    ep_root = EPISODES_DIR / episode_id
+    lang_dir = ep_root / lang
+    flat_storyboard = ep_root / "storyboard.json"
+
+    # Fallback to legacy single-language flat folder only if no <lang>/ exists and user didn't force a new lang
+    if not explicit_lang and not lang_dir.exists() and flat_storyboard.exists():
+        return ep_root / "captions.json", f"{episode_id} (single-lang)"
+
+    return lang_dir / "captions.json", f"{episode_id}/{lang}"
+
+
 def main() -> None:
-    default_episode = os.environ.get("EPISODE") or get_active_episode()
+    active_ep, active_lang = get_active_selection()
+    default_episode = os.environ.get("EPISODE") or active_ep
+    default_lang = (
+        os.environ.get("VIDEO_LANG") or os.environ.get("EP_LANG") or active_lang
+    ).lower()
 
     parser = argparse.ArgumentParser(
-        description="Tách timestamp từng từ từ file giọng đọc sang src/data/episodes/<episode>/captions.json."
+        description="Tách timestamp từng từ từ file giọng đọc sang src/data/episodes/<episode>/<lang>/captions.json."
     )
     parser.add_argument(
         "audio",
@@ -105,7 +133,13 @@ def main() -> None:
         "-e",
         "--episode",
         default=default_episode,
-        help=f"Mã tập đích trong src/data/episodes/ (mặc định: tập hiện hành '{default_episode}').",
+        help=f"Mã tập đích (hỗ trợ dạng 'ep01' hoặc 'ep01/en', mặc định: '{default_episode}').",
+    )
+    parser.add_argument(
+        "-l",
+        "--lang",
+        default=None,
+        help=f"Ngôn ngữ mục tiêu: vi, en, hoặc auto (mặc định: '{default_lang}').",
     )
     parser.add_argument(
         "--model",
@@ -113,16 +147,26 @@ def main() -> None:
         help="Model faster-whisper: tiny, base, small (khuyên dùng), medium, large-v3 (mặc định: small).",
     )
     parser.add_argument(
-        "--lang",
-        default="vi",
-        help="Mã ngôn ngữ (mặc định: vi). Truyền 'auto' để tự nhận diện.",
-    )
-    parser.add_argument(
         "--out",
         default=None,
-        help="Đường dẫn file JSON đầu ra tùy chỉnh (mặc định: src/data/episodes/<episode>/captions.json).",
+        help="Đường dẫn file JSON đầu ra tùy chỉnh.",
     )
     args = parser.parse_args()
+
+    episode_id = args.episode
+    explicit_lang = args.lang is not None
+    lang = (args.lang or "").lower()
+
+    # Support shorthand `-e ep01/en`
+    if "/" in episode_id:
+        ep_part, lang_part = episode_id.split("/", 1)
+        episode_id = ep_part
+        if not lang and lang_part:
+            lang = lang_part.lower()
+            explicit_lang = True
+
+    if not lang:
+        lang = default_lang
 
     try:
         from faster_whisper import WhisperModel
@@ -141,24 +185,34 @@ def main() -> None:
         print(f"[ERROR] {exc}")
         sys.exit(1)
 
-    out_path = (
-        Path(args.out)
-        if args.out
-        else (EPISODES_DIR / args.episode / "captions.json")
+    whisper_lang = None if lang == "auto" else lang
+    folder_lang = active_lang if lang == "auto" else lang
+    out_path, target_label = resolve_output_path(
+        episode_id, folder_lang, explicit_lang, args.out
     )
 
-    print(f"[EPISODE] Tập đích: {args.episode}")
+    print(f"[EPISODE] Tập đích: {target_label}")
     print(f"[AUDIO] Đang xử lý: {audio_path}")
-    print(f"[MODEL] faster-whisper '{args.model}' (Apple Silicon CPU / int8)...")
+    print(
+        f"[MODEL] faster-whisper '{args.model}' | lang={lang} (Apple Silicon CPU / int8)..."
+    )
 
     model = WhisperModel(args.model, device="cpu", compute_type="int8")
     segments, info = model.transcribe(
         str(audio_path),
-        language=None if args.lang == "auto" else args.lang,
+        language=whisper_lang,
         word_timestamps=True,
         vad_filter=True,
         vad_parameters={"min_silence_duration_ms": 300},
     )
+
+    # If --lang auto was used, place captions in detected language folder (en/vi) when not overridden
+    if lang == "auto" and not args.out:
+        detected = (info.language or "en").lower()
+        folder_lang = "vi" if detected == "vi" else "en"
+        out_path, target_label = resolve_output_path(
+            episode_id, folder_lang, False, None
+        )
 
     captions = []
     segment_summaries = []
@@ -200,7 +254,7 @@ def main() -> None:
     for line in segment_summaries:
         print(line)
     print(
-        f'\n[TIP] Gán "voiceover": "drive_voice/{audio_path.name}" vào src/data/episodes/{args.episode}/storyboard.json!'
+        f'\n[TIP] Gán "voiceover": "drive_voice/{audio_path.name}" vào {out_path.parent / "storyboard.json"}!'
     )
 
 

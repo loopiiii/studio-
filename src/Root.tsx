@@ -5,7 +5,11 @@ import {
   type StickmanVideoProps,
 } from "./components/StickmanVideo";
 import type { StoryboardData } from "./types/storyboard";
-import { activeCaptions, activeStoryboard } from "./data/active-episode";
+import {
+  ACTIVE_LANG,
+  activeCaptions,
+  activeStoryboard,
+} from "./data/active-episode";
 
 const getTotalDurationInFrames = (data: StoryboardData): number => {
   const fps = data.meta.fps || 30;
@@ -20,10 +24,16 @@ const calculateMetadata: CalculateMetadataFunction<StickmanVideoProps> = ({
   props,
 }) => {
   const fps = props.storyboard.meta.fps || 30;
+  const baseName = props.storyboard.meta.projectName || "stickman_video";
+  const langTag = ACTIVE_LANG.toUpperCase();
+  const defaultOutName = baseName.toUpperCase().endsWith(`_${langTag}`)
+    ? baseName
+    : `${baseName}_${langTag}`;
+
   return {
     fps,
     durationInFrames: getTotalDurationInFrames(props.storyboard),
-    defaultOutName: props.storyboard.meta.projectName || "stickman_video",
+    defaultOutName,
   };
 };
 
