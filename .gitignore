@@ -3,5 +3,26 @@ dist
 .DS_Store
 .env
 
-# Ignore the output video from Git but not videos you import into src/.
+# Ignore output videos, temp directories & heavy media files
 out
+tmp_out
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.m4a
+*.wav
+
+# Keep built-in lightweight Stickman SFX tracked in Git
+!public/builtin_sfx/
+!public/builtin_sfx/**
+
+# Ignore Google Drive symlinks and temporary synced assets
+public/drive_assets
+public/drive_voice
+public/_synced_assets
+
+# Python venv
+.venv
+__pycache__
+*.pyc

@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "projectName": "demo_stickman_6s",
+    "fps": 30,
+    "brandTag": "@STICKMAN.STUDIO",
+    "defaultBackground": "#fffdf5"
+  },
+  "audio": {
+    "voiceover": "",
+    "voiceoverVolume": 1
+  },
+  "captions": {
+    "enabled": true,
+    "highlightColor": "#facc15",
+    "textColor": "#ffffff",
+    "combineMs": 950
+  },
+  "scenes": [
+    {
+      "id": "scene_01_intro",
+      "durationInSeconds": 2,
+      "background": {
+        "color": "#fffdf5",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "left",
+        "scale": 1.02,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.1
+      },
+      "popup": {
+        "badge": "BÍ KÍP 2026",
+        "title": "Sửa đúng 1 file JSON",
+        "subtitle": "Tự dựng video Người Que cực nét!",
+        "icon": "brain",
+        "style": "speech-bubble",
+        "startSec": 0.15,
+        "accentColor": "#38bdf8"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "atSec": 0.15,
+          "volume": 0.8
+        }
+      ]
+    },
+    {
+      "id": "scene_02_smug",
+      "durationInSeconds": 2,
+      "background": {
+        "color": "#fef9c3",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "right",
+        "scale": 1.08,
+        "enterAnimation": "slide-left",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-out",
+        "zoomIntensity": 0.12
+      },
+      "popup": {
+        "badge": "0 GB Ổ CỨNG MAC",
+        "title": "Render thẳng lên Drive",
+        "subtitle": "Xuất xong tự dọn sạch file tạm!",
+        "icon": "sparkles",
+        "style": "comic-card",
+        "startSec": 0.1,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "name": "whoosh",
+          "atSec": 0.0,
+          "volume": 0.75,
+          "visualText": "VÙ!!"
+        }
+      ]
+    },
+    {
+      "id": "scene_03_punchline",
+      "durationInSeconds": 2,
+      "background": {
+        "color": "#fee2e2",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "angry",
+        "position": "center",
+        "scale": 1.24,
+        "enterAnimation": "slam",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.24,
+        "shake": {
+          "enabled": true,
+          "intensity": 26,
+          "startSec": 0.05,
+          "durationSec": 0.55
+        },
+        "speedLines": true
+      },
+      "popup": {
+        "badge": "PUNCHLINE",
+        "title": "BÙM! 16:9 & 9:16 XONG!",
+        "subtitle": "Không cần mở Premiere làm chi cho cực!",
+        "icon": "flame",
+        "style": "stamp",
+        "startSec": 0.08,
+        "accentColor": "#facc15"
+      },
+      "sfx": [
+        {
+          "name": "boom",
+          "atSec": 0.04,
+          "volume": 0.95,
+          "visualText": "BÙM!!"
+        }
+      ],
+      "flashOnEnter": true
+    }
+  ]
+}

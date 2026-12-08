@@ -9,7 +9,13 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "^4.0.549",
     "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/media": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
+    "lucide-react": "^1.89.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549"
@@ -24,9 +30,18 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "studio": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "episode": "node scripts/episode.mjs",
+    "link-drive": "node scripts/link-drive.mjs",
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "sync-assets:clean": "node scripts/sync-assets.mjs --clean",
+    "transcribe": ".venv/bin/python scripts/transcribe.py",
+    "export:16x9": "node scripts/export-video.mjs 16x9",
+    "export:9x16": "node scripts/export-video.mjs 9x16",
+    "export:all": "node scripts/export-video.mjs all"
   },
   "allowScripts": {
     "esbuild": false

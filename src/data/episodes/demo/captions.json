@@ -1,0 +1,23 @@
+[
+  { "text": "Chỉ", "startMs": 0, "endMs": 280, "timestampMs": 140, "confidence": 0.99 },
+  { "text": " cần", "startMs": 280, "endMs": 560, "timestampMs": 420, "confidence": 0.99 },
+  { "text": " sửa", "startMs": 560, "endMs": 900, "timestampMs": 730, "confidence": 0.99 },
+  { "text": " 1", "startMs": 900, "endMs": 1140, "timestampMs": 1020, "confidence": 0.99 },
+  { "text": " file", "startMs": 1140, "endMs": 1480, "timestampMs": 1310, "confidence": 0.99 },
+  { "text": " JSON!", "startMs": 1480, "endMs": 1950, "timestampMs": 1715, "confidence": 0.99 },
+
+  { "text": "Render", "startMs": 2020, "endMs": 2400, "timestampMs": 2210, "confidence": 0.99 },
+  { "text": " thẳng", "startMs": 2400, "endMs": 2740, "timestampMs": 2570, "confidence": 0.99 },
+  { "text": " Google", "startMs": 2740, "endMs": 3180, "timestampMs": 2960, "confidence": 0.99 },
+  { "text": " Drive,", "startMs": 3180, "endMs": 3520, "timestampMs": 3350, "confidence": 0.99 },
+  { "text": " 0GB", "startMs": 3520, "endMs": 3760, "timestampMs": 3640, "confidence": 0.99 },
+  { "text": " máy!", "startMs": 3760, "endMs": 3980, "timestampMs": 3870, "confidence": 0.99 },
+
+  { "text": "Quá", "startMs": 4050, "endMs": 4380, "timestampMs": 4215, "confidence": 0.99 },
+  { "text": " đã!", "startMs": 4380, "endMs": 4760, "timestampMs": 4570, "confidence": 0.99 },
+  { "text": " Bùm", "startMs": 4760, "endMs": 5120, "timestampMs": 4940, "confidence": 0.99 },
+  { "text": " phát", "startMs": 5120, "endMs": 5460, "timestampMs": 5290, "confidence": 0.99 },
+  { "text": " lên", "startMs": 5460, "endMs": 5720, "timestampMs": 5590, "confidence": 0.99 },
+  { "text": " xu", "startMs": 5720, "endMs": 5860, "timestampMs": 5790, "confidence": 0.99 },
+  { "text": " hướng!", "startMs": 5860, "endMs": 6000, "timestampMs": 5930, "confidence": 0.99 }
+]
