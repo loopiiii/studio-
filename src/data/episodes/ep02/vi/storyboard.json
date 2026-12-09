@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "projectName": "ep02_bk_vs_ftu_full",
+    "fps": 30,
+    "brandTag": "@STICKMAN.STUDIO",
+    "defaultBackground": "#fffdf5"
+  },
+  "audio": {
+    "voiceover": "drive_voice/ep02_vi_clean.mp3",
+    "voiceoverVolume": 1
+  },
+  "captions": {
+    "enabled": true,
+    "highlightColor": "#facc15",
+    "textColor": "#ffffff",
+    "combineMs": 520
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "durationInSeconds": 9.3,
+      "layout": "illustration-full",
+      "illustration": "ep02-island-hook",
+      "illustrationConfig": {
+        "dayBadgeText": "NGÀY 1",
+        "redButtonAtSec": 7.4
+      },
+      "background": {
+        "color": "#fffdf5",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.05,
+        "shake": {
+          "enabled": true,
+          "intensity": 16,
+          "startSec": 7.68,
+          "durationSec": 0.45
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-drum-big.wav",
+          "atSec": 0.05,
+          "volume": 0.42
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/everyday-props/props-splash.wav",
+          "atSec": 4.15,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/mechanical/mechanical-switch-heavy.wav",
+          "atSec": 7.68,
+          "volume": 0.42
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-breach.wav",
+          "atSec": 8.0,
+          "volume": 0.32
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_02a_khoa",
+      "durationInSeconds": 3.4,
+      "layout": "illustration-full",
+      "illustration": "ep02-khoa-casio",
+      "background": {
+        "color": "#eff6ff",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-blip-clear.wav",
+          "atSec": 1.2,
+          "volume": 0.34
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-blip-clear.wav",
+          "atSec": 2.15,
+          "volume": 0.34
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_02b_linh",
+      "durationInSeconds": 4.3,
+      "layout": "illustration-full",
+      "illustration": "ep02-linh-orgchart",
+      "background": {
+        "color": "#fffbeb",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.08
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-chalk-draw.wav",
+          "atSec": 2.6,
+          "volume": 0.4
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_03_bk_action",
+      "durationInSeconds": 8.2,
+      "layout": "illustration-full",
+      "illustration": "ep02-bk-action",
+      "background": {
+        "color": "#eff6ff",
+        "pattern": "notebook"
+      },
+      "character": {
+        "expression": "explaining",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.06
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-1.wav",
+          "atSec": 1.65,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-2.wav",
+          "atSec": 3.3,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-3.wav",
+          "atSec": 4.9,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/foley/foley-wood-touch.wav",
+          "atSec": 5.95,
+          "volume": 0.42
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_04_ftu_action",
+      "durationInSeconds": 9.5,
+      "layout": "illustration-full",
+      "illustration": "ep02-ftu-action",
+      "background": {
+        "color": "#fff7ed",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.06
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-draw.wav",
+          "atSec": 1.7,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/writing-and-drawing/writing-marker-draw.wav",
+          "atSec": 4.1,
+          "volume": 0.35
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/notifications/notification-success-sparkle.wav",
+          "atSec": 7.45,
+          "volume": 0.4
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_05_night1_split",
+      "durationInSeconds": 8.2,
+      "layout": "illustration-full",
+      "illustration": "ep02-night1-split",
+      "background": {
+        "color": "#0f172a",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "idle",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.05,
+        "shake": {
+          "enabled": true,
+          "intensity": 14,
+          "startSec": 2.55,
+          "durationSec": 0.35
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/notifications/notification-failure-wobble.wav",
+          "atSec": 2.55,
+          "volume": 0.4
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/notifications/notification-success-sparkle.wav",
+          "atSec": 4.65,
+          "volume": 0.34
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_06_night5_storm",
+      "durationInSeconds": 7.4,
+      "layout": "illustration-full",
+      "illustration": "ep02-night5-storm",
+      "background": {
+        "color": "#020617",
+        "pattern": "solid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.07,
+        "shake": {
+          "enabled": true,
+          "intensity": 20,
+          "startSec": 1.3,
+          "durationSec": 0.55
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/cinematic-hits/cinematic-thunder-massive.wav",
+          "atSec": 1.25,
+          "volume": 0.42
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-slow-hard.wav",
+          "atSec": 2.05,
+          "volume": 0.4
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-3.wav",
+          "atSec": 4.1,
+          "volume": 0.34
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_07_red_button_heli",
+      "durationInSeconds": 4.3,
+      "layout": "illustration-full",
+      "illustration": "ep02-red-button-heli",
+      "background": {
+        "color": "#020617",
+        "pattern": "solid"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.08,
+        "shake": {
+          "enabled": true,
+          "intensity": 22,
+          "startSec": 2.3,
+          "durationSec": 0.4
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/mechanical/mechanical-switch-heavy.wav",
+          "atSec": 2.3,
+          "volume": 0.44
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-breach.wav",
+          "atSec": 2.45,
+          "volume": 0.34
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/booms-and-bass/bass-rumble-long.wav",
+          "atSec": 2.9,
+          "volume": 0.38
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_08_week1_score",
+      "durationInSeconds": 3.7,
+      "layout": "illustration-full",
+      "illustration": "ep02-week1-score",
+      "background": {
+        "color": "#18181b",
+        "pattern": "dot-grid"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.06,
+        "shake": {
+          "enabled": true,
+          "intensity": 18,
+          "startSec": 2.55,
+          "durationSec": 0.35
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/whooshes/whoosh-fast-hard.wav",
+          "atSec": 0.0,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/data/data-number-land.wav",
+          "atSec": 1.45,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/data/data-decrease-short.wav",
+          "atSec": 2.55,
+          "volume": 0.42
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_09_ep2_teaser",
+      "durationInSeconds": 4.5,
+      "layout": "illustration-full",
+      "illustration": "ep02-khoa-error",
+      "background": {
+        "color": "#020617",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "shocked",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "punch-in",
+        "zoomIntensity": 0.1,
+        "shake": {
+          "enabled": true,
+          "intensity": 20,
+          "startSec": 1.5,
+          "durationSec": 0.45
+        }
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/risers-and-fallers/riser-1s-strong.wav",
+          "atSec": 0.45,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-glitch-clear.wav",
+          "atSec": 1.5,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/booms-and-bass/bass-sub-drop-medium.wav",
+          "atSec": 1.55,
+          "volume": 0.42
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/digital/digital-denied.wav",
+          "atSec": 1.75,
+          "volume": 0.34
+        }
+      ],
+      "flashOnEnter": true
+    },
+    {
+      "id": "scene_10_cta",
+      "durationInSeconds": 7.2,
+      "layout": "illustration-full",
+      "illustration": "ep02-cta",
+      "background": {
+        "color": "#fffbeb",
+        "pattern": "radial-comic"
+      },
+      "character": {
+        "expression": "smug",
+        "position": "center",
+        "scale": 1,
+        "enterAnimation": "pop",
+        "talkBounce": true
+      },
+      "camera": {
+        "zoom": "zoom-in",
+        "zoomIntensity": 0.06
+      },
+      "sfx": [
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/logo-stings/sting-bold-short.wav",
+          "atSec": 0.05,
+          "volume": 0.38
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-1.wav",
+          "atSec": 3.2,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/tones/tone-step-2.wav",
+          "atSec": 4.4,
+          "volume": 0.36
+        },
+        {
+          "src": "drive_assets/sfx/sfx-kit/sounds/notifications/notification-success-sparkle.wav",
+          "atSec": 5.45,
+          "volume": 0.4
+        }
+      ],
+      "flashOnEnter": true
+    }
+  ]
+}

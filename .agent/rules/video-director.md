@@ -35,11 +35,7 @@ Khi người dùng gửi **kịch bản + file giọng đọc** (trong Google Dr
   },
   "audio": {
     "voiceover": "drive_voice/ep01.mp3",
-    "voiceoverVolume": 1,
-    "bgm": {
-      "src": "drive_assets/music/lofi.mp3",
-      "volume": 0.16
-    }
+    "voiceoverVolume": 1
   },
   "captions": {
     "enabled": true,
@@ -138,7 +134,9 @@ Khi người dùng gửi **kịch bản + file giọng đọc** (trong Google Dr
 
 ### Âm thanh SFX (`sfx[]`)
 - Tích hợp sẵn: `"boom"` (đánh punchline), `"whoosh"` (chuyển cảnh nhanh), `"pop"` (hiện chữ/popup)
-- Hoặc SFX riêng trên Drive: `src: "drive_assets/sfx/ten_file.mp3"`
+- **Kho 320 SFX CC0 (`wyzowl/sfx-kit`) đã cài sẵn trên Drive:** nằm tại `public/drive_assets/sfx/sfx-kit/` (dùng trong JSON dạng `src: "drive_assets/sfx/sfx-kit/sounds/<category>/<id>.wav"`).
+  - Trước khi chọn SFX cho tập mới, đọc nhanh danh mục tại `public/drive_assets/sfx/sfx-kit/catalogue.md` (và `GUIDE.md` nếu cần căn `sync.at`) để chọn đúng tiếng khớp hành động (whoosh, cinematic hit, thunder, riser, writing, notification, digital glitch, data countup/decrease, money...).
+- Hoặc SFX riêng khác trên Drive: `src: "drive_assets/sfx/ten_file.mp3"`
 - Thêm `visualText: "BÙM!!"` hoặc `"VÙ!!"` để hiện chữ hiệu ứng truyện tranh bay ra góc màn hình.
 
 ---

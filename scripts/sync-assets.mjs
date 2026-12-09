@@ -30,7 +30,6 @@ function collectReferencedPaths(storyboard) {
   };
 
   maybeAdd(storyboard?.audio?.voiceover);
-  maybeAdd(storyboard?.audio?.bgm?.src);
 
   for (const scene of storyboard?.scenes ?? []) {
     maybeAdd(scene?.background?.image);

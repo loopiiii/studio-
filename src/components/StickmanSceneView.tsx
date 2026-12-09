@@ -6,6 +6,7 @@ import { CameraRig } from "./CameraRig";
 import { StickmanCharacter } from "./stickman/StickmanCharacter";
 import { ScenePopup } from "./ScenePopup";
 import { SfxLayer } from "./SfxLayer";
+import { SceneIllustration } from "./illustrations/SceneIllustration";
 
 type StickmanSceneViewProps = {
   scene: StoryboardScene;
@@ -40,6 +41,8 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
 }) => {
   const isFullBroll =
     scene.layout === "broll-full" && Boolean(scene.background?.video);
+  const isFullIllustration =
+    scene.layout === "illustration-full" && Boolean(scene.illustration);
 
   const hasPopup = Boolean(
     scene.popup &&
@@ -76,7 +79,57 @@ export const StickmanSceneView: React.FC<StickmanSceneViewProps> = ({
           isFullBroll={isFullBroll}
         />
 
-        {isFullBroll ? (
+        {isFullIllustration && scene.illustration ? (
+          /* FULL-STAGE HAND-DRAWN COMIC ILLUSTRATION PANEL (Method A) */
+          <AbsoluteFill
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              justifyContent: "center",
+              paddingTop: isVertical ? 120 : 78,
+              paddingBottom: isVertical ? 475 : 210,
+              paddingLeft: isVertical ? 46 : 110,
+              paddingRight: isVertical ? 46 : 110,
+              gap: 20,
+            }}
+          >
+            {hasPopup && scene.popup ? (
+              <div
+                style={{
+                  width: "100%",
+                  display: "flex",
+                  justifyContent: "center",
+                  zIndex: 25,
+                }}
+              >
+                <ScenePopup popup={scene.popup} isVertical={isVertical} />
+              </div>
+            ) : null}
+
+            <div
+              style={{
+                width: isVertical ? "100%" : "auto",
+                height: isVertical ? "auto" : "100%",
+                maxWidth: isVertical ? 988 : 1180,
+                maxHeight: isVertical ? 1110 : 750,
+                aspectRatio: isVertical ? "960 / 1060" : "960 / 840",
+                borderRadius: 28,
+                border: "8px solid #18181b",
+                boxShadow: "14px 14px 0px #18181b",
+                overflow: "hidden",
+                backgroundColor: "#ffffff",
+                zIndex: 15,
+              }}
+            >
+              <SceneIllustration
+                name={scene.illustration}
+                config={scene.illustrationConfig}
+                isVertical={isVertical}
+              />
+            </div>
+          </AbsoluteFill>
+        ) : isFullBroll ? (
           /* FULL-BLEED B-ROLL CUTAWAY (with optional top badge & corner Stickman PiP) */
           <AbsoluteFill>
             {hasPopup && scene.popup ? (

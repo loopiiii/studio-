@@ -155,6 +155,7 @@ function main() {
           tmpFilePath,
           `--props=${propsFilePath}`,
           "--codec=h264",
+          "--audio-codec=aac",
           "--pixel-format=yuv420p",
         ],
         {

@@ -31,6 +31,26 @@ export type BuiltinSfxName = "boom" | "whoosh" | "pop";
 
 export type BackgroundPattern = "notebook" | "dot-grid" | "radial-comic" | "solid";
 
+export type SceneIllustrationName =
+  | "ep02-island-hook"
+  | "ep02-khoa-casio"
+  | "ep02-linh-orgchart"
+  | "ep02-bk-action"
+  | "ep02-ftu-action"
+  | "ep02-night1-split"
+  | "ep02-night5-storm"
+  | "ep02-red-button-heli"
+  | "ep02-week1-score"
+  | "ep02-khoa-error"
+  | "ep02-cta";
+
+export type SceneIllustrationConfig = {
+  /** Scene-local time (sec) when the red eject button flashes on screen */
+  redButtonAtSec?: number;
+  /** Optional custom day badge text (default: "NGÀY 1") */
+  dayBadgeText?: string;
+};
+
 export type StoryboardSfx = {
   /** Built-in SFX name ("boom" | "whoosh" | "pop") */
   name?: BuiltinSfxName;
@@ -107,8 +127,12 @@ export type StoryboardBackground = {
 export type StoryboardScene = {
   id: string;
   durationInSeconds: number;
-  /** "default" shows Stickman + optional card; "broll-full" shows full-bleed muted B-roll cutaway */
-  layout?: "default" | "broll-full";
+  /** "default" shows Stickman + optional card; "broll-full" shows full-bleed muted B-roll cutaway; "illustration-full" shows full-stage animated SVG comic illustration */
+  layout?: "default" | "broll-full" | "illustration-full";
+  /** Optional animated SVG comic illustration (Method A) */
+  illustration?: SceneIllustrationName;
+  /** Optional timing/label config for the SVG illustration */
+  illustrationConfig?: SceneIllustrationConfig;
   /** When layout === "broll-full", optionally show a corner Stickman reaction (default: true) */
   showCharacterInBroll?: boolean;
   background?: StoryboardBackground;
@@ -131,11 +155,6 @@ export type StoryboardData = {
     /** Voiceover file path relative to public/ (e.g. "drive_voice/ep01.mp3") */
     voiceover?: string;
     voiceoverVolume?: number;
-    bgm?: {
-      /** BGM file path relative to public/ (e.g. "drive_assets/music/lofi.mp3") */
-      src: string;
-      volume?: number;
-    };
   };
   captions?: {
     enabled: boolean;
